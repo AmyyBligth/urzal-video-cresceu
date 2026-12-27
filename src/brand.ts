@@ -3,8 +3,8 @@ import { continueRender, delayRender, interpolate, spring, staticFile, useCurren
 export const W = 1080;
 export const H = 1920;
 export const FPS = 30;
-export const DURATION_S = 168.3;
-export const TOTAL_FRAMES = Math.round(DURATION_S * FPS); // 5049 frames (~2:48)
+export const DURATION_S = 149.81;
+export const TOTAL_FRAMES = Math.round(DURATION_S * FPS); // 4494 frames (~2:30)
 
 export const brand = {
   plumDark: "#190726",
