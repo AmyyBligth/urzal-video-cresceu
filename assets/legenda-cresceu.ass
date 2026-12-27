@@ -1,0 +1,465 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Legenda,Noto Sans,58,&H00FFFFFF,&H00FFFFFF,&H00240A33,&H00000000,1,0,0,0,100,100,0,0,1,5,0,8,50,50,130,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.28,Legenda,,0,0,0,,{\c&HE8A7D8&}Faz{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.28,0:00:00.66,Legenda,,0,0,0,,Faz {\c&HE8A7D8&}dois{\c&HFFFFFF&}
+Dialogue: 0,0:00:00.66,0:00:01.36,Legenda,,0,0,0,,Faz dois {\c&HE8A7D8&}dias,{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.36,0:00:01.57,Legenda,,0,0,0,,Faz dois dias, {\c&HE8A7D8&}o{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.57,0:00:01.78,Legenda,,0,0,0,,Faz dois dias, o\N{\c&HE8A7D8&}Urzal{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.78,0:00:02.02,Legenda,,0,0,0,,Faz dois dias, o\NUrzal {\c&HE8A7D8&}era{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.02,0:00:02.16,Legenda,,0,0,0,,Faz dois dias, o\NUrzal era {\c&HE8A7D8&}um{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.16,0:00:02.51,Legenda,,0,0,0,,Faz dois dias, o\NUrzal era um {\c&HE8A7D8&}presente{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.51,0:00:02.86,Legenda,,0,0,0,,Faz dois dias, o\NUrzal era um presente\N{\c&HE8A7D8&}pra{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.86,0:00:03.06,Legenda,,0,0,0,,Faz dois dias, o\NUrzal era um presente\Npra {\c&HE8A7D8&}uma{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.06,0:00:03.38,Legenda,,0,0,0,,Faz dois dias, o\NUrzal era um presente\Npra uma {\c&HE8A7D8&}pessoa{\c&HFFFFFF&}
+Dialogue: 0,0:00:03.38,0:00:04.50,Legenda,,0,0,0,,Faz dois dias, o\NUrzal era um presente\Npra uma pessoa {\c&HE8A7D8&}só.{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.18,0:00:04.76,Legenda,,0,0,0,,{\c&HE8A7D8&}Hoje,{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.76,0:00:04.90,Legenda,,0,0,0,,Hoje, {\c&HE8A7D8&}ele{\c&HFFFFFF&}
+Dialogue: 0,0:00:04.90,0:00:05.14,Legenda,,0,0,0,,Hoje, ele {\c&HE8A7D8&}virou{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.14,0:00:05.50,Legenda,,0,0,0,,Hoje, ele virou {\c&HE8A7D8&}um{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.50,0:00:05.66,Legenda,,0,0,0,,Hoje, ele virou um\N{\c&HE8A7D8&}campo{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.66,0:00:06.12,Legenda,,0,0,0,,Hoje, ele virou um\Ncampo {\c&HE8A7D8&}onde{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.12,0:00:06.50,Legenda,,0,0,0,,Hoje, ele virou um\Ncampo onde {\c&HE8A7D8&}muita{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.50,0:00:06.82,Legenda,,0,0,0,,Hoje, ele virou um\Ncampo onde muita\N{\c&HE8A7D8&}gente{\c&HFFFFFF&}
+Dialogue: 0,0:00:06.82,0:00:07.18,Legenda,,0,0,0,,Hoje, ele virou um\Ncampo onde muita\Ngente {\c&HE8A7D8&}planta{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.18,0:00:08.44,Legenda,,0,0,0,,Hoje, ele virou um\Ncampo onde muita\Ngente planta {\c&HE8A7D8&}junto.{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.12,0:00:08.26,Legenda,,0,0,0,,{\c&HE8A7D8&}Uma{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.26,0:00:08.54,Legenda,,0,0,0,,Uma {\c&HE8A7D8&}moça{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.54,0:00:08.68,Legenda,,0,0,0,,Uma moça {\c&HE8A7D8&}que{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.68,0:00:08.86,Legenda,,0,0,0,,Uma moça que {\c&HE8A7D8&}eu{\c&HFFFFFF&}
+Dialogue: 0,0:00:08.86,0:00:09.14,Legenda,,0,0,0,,Uma moça que eu {\c&HE8A7D8&}nunca{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.14,0:00:09.30,Legenda,,0,0,0,,Uma moça que eu nunca {\c&HE8A7D8&}vi{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.30,0:00:09.48,Legenda,,0,0,0,,Uma moça que eu nunca vi\N{\c&HE8A7D8&}na{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.48,0:00:09.82,Legenda,,0,0,0,,Uma moça que eu nunca vi\Nna {\c&HE8A7D8&}vida{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.82,0:00:10.28,Legenda,,0,0,0,,Uma moça que eu nunca vi\Nna vida {\c&HE8A7D8&}comentou{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.28,0:00:10.48,Legenda,,0,0,0,,Uma moça que eu nunca vi\Nna vida comentou {\c&HE8A7D8&}que{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.48,0:00:10.68,Legenda,,0,0,0,,Uma moça que eu nunca vi\Nna vida comentou que {\c&HE8A7D8&}ele{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.68,0:00:10.70,Legenda,,0,0,0,,Uma moça que eu nunca vi\Nna vida comentou que ele\N{\c&HE8A7D8&}é{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.70,0:00:10.90,Legenda,,0,0,0,,Uma moça que eu nunca vi\Nna vida comentou que ele\Né {\c&HE8A7D8&}o{\c&HFFFFFF&}
+Dialogue: 0,0:00:10.90,0:00:11.42,Legenda,,0,0,0,,Uma moça que eu nunca vi\Nna vida comentou que ele\Né o {\c&HE8A7D8&}melhor{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.42,0:00:11.80,Legenda,,0,0,0,,Uma moça que eu nunca vi\Nna vida comentou que ele\Né o melhor {\c&HE8A7D8&}site{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.80,0:00:11.94,Legenda,,0,0,0,,Uma moça que eu nunca vi\Nna vida comentou que ele\Né o melhor site {\c&HE8A7D8&}de{\c&HFFFFFF&}
+Dialogue: 0,0:00:11.94,0:00:12.44,Legenda,,0,0,0,,Uma moça que eu nunca vi\Nna vida comentou que ele\Né o melhor site de\N{\c&HE8A7D8&}aprendizado{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.44,0:00:12.62,Legenda,,0,0,0,,Uma moça que eu nunca vi\Nna vida comentou que ele\Né o melhor site de\Naprendizado {\c&HE8A7D8&}que{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.62,0:00:12.74,Legenda,,0,0,0,,Uma moça que eu nunca vi\Nna vida comentou que ele\Né o melhor site de\Naprendizado que {\c&HE8A7D8&}ela{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.74,0:00:12.94,Legenda,,0,0,0,,Uma moça que eu nunca vi\Nna vida comentou que ele\Né o melhor site de\Naprendizado que ela {\c&HE8A7D8&}já{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.94,0:00:13.67,Legenda,,0,0,0,,Uma moça que eu nunca vi\Nna vida comentou que ele\Né o melhor site de\Naprendizado que ela já {\c&HE8A7D8&}viu.{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.35,0:00:13.76,Legenda,,0,0,0,,{\c&HE8A7D8&}Eu{\c&HFFFFFF&}
+Dialogue: 0,0:00:13.76,0:00:14.00,Legenda,,0,0,0,,Eu {\c&HE8A7D8&}quase{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.00,0:00:15.38,Legenda,,0,0,0,,Eu quase {\c&HE8A7D8&}chorei.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.06,0:00:15.12,Legenda,,0,0,0,,{\c&HE8A7D8&}E{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.12,0:00:15.24,Legenda,,0,0,0,,E {\c&HE8A7D8&}tem{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.24,0:00:15.48,Legenda,,0,0,0,,E tem {\c&HE8A7D8&}gente{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.48,0:00:15.94,Legenda,,0,0,0,,E tem gente {\c&HE8A7D8&}aprendendo{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.94,0:00:16.62,Legenda,,0,0,0,,E tem gente aprendendo\N{\c&HE8A7D8&}tarô{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.62,0:00:16.84,Legenda,,0,0,0,,E tem gente aprendendo\Ntarô {\c&HE8A7D8&}por{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.84,0:00:17.36,Legenda,,0,0,0,,E tem gente aprendendo\Ntarô por {\c&HE8A7D8&}ele,{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.36,0:00:17.44,Legenda,,0,0,0,,E tem gente aprendendo\Ntarô por ele, {\c&HE8A7D8&}um{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.44,0:00:17.72,Legenda,,0,0,0,,E tem gente aprendendo\Ntarô por ele, um\N{\c&HE8A7D8&}pouquinho{\c&HFFFFFF&}
+Dialogue: 0,0:00:17.72,0:00:18.02,Legenda,,0,0,0,,E tem gente aprendendo\Ntarô por ele, um\Npouquinho {\c&HE8A7D8&}por{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.02,0:00:19.18,Legenda,,0,0,0,,E tem gente aprendendo\Ntarô por ele, um\Npouquinho por {\c&HE8A7D8&}dia.{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.86,0:00:18.98,Legenda,,0,0,0,,{\c&HE8A7D8&}E{\c&HFFFFFF&}
+Dialogue: 0,0:00:18.98,0:00:19.06,Legenda,,0,0,0,,E {\c&HE8A7D8&}o{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.06,0:00:19.32,Legenda,,0,0,0,,E o {\c&HE8A7D8&}campo{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.32,0:00:19.74,Legenda,,0,0,0,,E o campo {\c&HE8A7D8&}não{\c&HFFFFFF&}
+Dialogue: 0,0:00:19.74,0:00:20.02,Legenda,,0,0,0,,E o campo não\N{\c&HE8A7D8&}para{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.02,0:00:20.22,Legenda,,0,0,0,,E o campo não\Npara {\c&HE8A7D8&}de{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.22,0:00:21.30,Legenda,,0,0,0,,E o campo não\Npara de {\c&HE8A7D8&}crescer.{\c&HFFFFFF&}
+Dialogue: 0,0:00:20.98,0:00:21.14,Legenda,,0,0,0,,{\c&HE8A7D8&}Já{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.14,0:00:21.76,Legenda,,0,0,0,,Já {\c&HE8A7D8&}são{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.76,0:00:21.76,Legenda,,0,0,0,,Já são {\c&HE8A7D8&}noventa{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.76,0:00:21.76,Legenda,,0,0,0,,Já são noventa {\c&HE8A7D8&}e{\c&HFFFFFF&}
+Dialogue: 0,0:00:21.76,0:00:22.38,Legenda,,0,0,0,,Já são noventa e\N{\c&HE8A7D8&}cinco{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.38,0:00:22.88,Legenda,,0,0,0,,Já são noventa e\Ncinco {\c&HE8A7D8&}flores{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.88,0:00:24.24,Legenda,,0,0,0,,Já são noventa e\Ncinco flores {\c&HE8A7D8&}plantadas.{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.92,0:00:24.06,Legenda,,0,0,0,,{\c&HE8A7D8&}E{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.06,0:00:24.56,Legenda,,0,0,0,,E {\c&HE8A7D8&}hoje,{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.56,0:00:25.06,Legenda,,0,0,0,,E hoje, {\c&HE8A7D8&}sete{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.06,0:00:25.44,Legenda,,0,0,0,,E hoje, sete\N{\c&HE8A7D8&}velas{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.44,0:00:25.64,Legenda,,0,0,0,,E hoje, sete\Nvelas {\c&HE8A7D8&}foram{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.64,0:00:26.94,Legenda,,0,0,0,,E hoje, sete\Nvelas foram {\c&HE8A7D8&}acesas.{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.62,0:00:26.94,Legenda,,0,0,0,,{\c&HE8A7D8&}Quer{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.94,0:00:27.08,Legenda,,0,0,0,,Quer {\c&HE8A7D8&}ver{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.08,0:00:27.18,Legenda,,0,0,0,,Quer ver {\c&HE8A7D8&}o{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.18,0:00:27.44,Legenda,,0,0,0,,Quer ver o {\c&HE8A7D8&}que{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.44,0:00:27.68,Legenda,,0,0,0,,Quer ver o que\N{\c&HE8A7D8&}chegou{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.68,0:00:27.90,Legenda,,0,0,0,,Quer ver o que\Nchegou {\c&HE8A7D8&}de{\c&HFFFFFF&}
+Dialogue: 0,0:00:27.90,0:00:28.52,Legenda,,0,0,0,,Quer ver o que\Nchegou de {\c&HE8A7D8&}novo?{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.20,0:00:28.80,Legenda,,0,0,0,,{\c&HE8A7D8&}O{\c&HFFFFFF&}
+Dialogue: 0,0:00:28.80,0:00:29.02,Legenda,,0,0,0,,O {\c&HE8A7D8&}Livro{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.02,0:00:29.30,Legenda,,0,0,0,,O Livro {\c&HE8A7D8&}das{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.30,0:00:30.26,Legenda,,0,0,0,,O Livro das {\c&HE8A7D8&}Ervas{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.26,0:00:30.58,Legenda,,0,0,0,,O Livro das Ervas {\c&HE8A7D8&}abriu.{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.26,0:00:30.26,Legenda,,0,0,0,,{\c&HE8A7D8&}Cinquenta{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.26,0:00:30.26,Legenda,,0,0,0,,Cinquenta {\c&HE8A7D8&}e{\c&HFFFFFF&}
+Dialogue: 0,0:00:30.26,0:00:31.22,Legenda,,0,0,0,,Cinquenta e {\c&HE8A7D8&}seis{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.22,0:00:32.22,Legenda,,0,0,0,,Cinquenta e seis\N{\c&HE8A7D8&}plantas,{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.22,0:00:32.46,Legenda,,0,0,0,,Cinquenta e seis\Nplantas, {\c&HE8A7D8&}cada{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.46,0:00:32.76,Legenda,,0,0,0,,Cinquenta e seis\Nplantas, cada {\c&HE8A7D8&}uma{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.76,0:00:33.02,Legenda,,0,0,0,,Cinquenta e seis\Nplantas, cada uma\N{\c&HE8A7D8&}com{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.02,0:00:33.10,Legenda,,0,0,0,,Cinquenta e seis\Nplantas, cada uma\Ncom {\c&HE8A7D8&}o{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.10,0:00:33.20,Legenda,,0,0,0,,Cinquenta e seis\Nplantas, cada uma\Ncom o {\c&HE8A7D8&}seu{\c&HFFFFFF&}
+Dialogue: 0,0:00:33.20,0:00:34.10,Legenda,,0,0,0,,Cinquenta e seis\Nplantas, cada uma\Ncom o seu {\c&HE8A7D8&}desenho,{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.10,0:00:34.18,Legenda,,0,0,0,,Cinquenta e seis\Nplantas, cada uma\Ncom o seu desenho, {\c&HE8A7D8&}a{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.18,0:00:34.36,Legenda,,0,0,0,,Cinquenta e seis\Nplantas, cada uma\Ncom o seu desenho, a\N{\c&HE8A7D8&}sua{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.36,0:00:34.78,Legenda,,0,0,0,,Cinquenta e seis\Nplantas, cada uma\Ncom o seu desenho, a\Nsua {\c&HE8A7D8&}página{\c&HFFFFFF&}
+Dialogue: 0,0:00:34.78,0:00:35.12,Legenda,,0,0,0,,Cinquenta e seis\Nplantas, cada uma\Ncom o seu desenho, a\Nsua página {\c&HE8A7D8&}e{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.12,0:00:35.18,Legenda,,0,0,0,,Cinquenta e seis\Nplantas, cada uma\Ncom o seu desenho, a\Nsua página e {\c&HE8A7D8&}o{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.18,0:00:35.34,Legenda,,0,0,0,,Cinquenta e seis\Nplantas, cada uma\Ncom o seu desenho, a\Nsua página e o {\c&HE8A7D8&}seu{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.34,0:00:36.66,Legenda,,0,0,0,,Cinquenta e seis\Nplantas, cada uma\Ncom o seu desenho, a\Nsua página e o seu {\c&HE8A7D8&}treino.{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.34,0:00:36.38,Legenda,,0,0,0,,{\c&HE8A7D8&}O{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.38,0:00:36.58,Legenda,,0,0,0,,O {\c&HE8A7D8&}Livro{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.58,0:00:36.80,Legenda,,0,0,0,,O Livro {\c&HE8A7D8&}das{\c&HFFFFFF&}
+Dialogue: 0,0:00:36.80,0:00:37.24,Legenda,,0,0,0,,O Livro das {\c&HE8A7D8&}Pedras{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.24,0:00:38.25,Legenda,,0,0,0,,O Livro das Pedras {\c&HE8A7D8&}também.{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.93,0:00:38.62,Legenda,,0,0,0,,{\c&HE8A7D8&}Cinquenta{\c&HFFFFFF&}
+Dialogue: 0,0:00:38.62,0:00:39.46,Legenda,,0,0,0,,Cinquenta {\c&HE8A7D8&}cristais,{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.46,0:00:39.84,Legenda,,0,0,0,,Cinquenta cristais,\N{\c&HE8A7D8&}página{\c&HFFFFFF&}
+Dialogue: 0,0:00:39.84,0:00:40.16,Legenda,,0,0,0,,Cinquenta cristais,\Npágina {\c&HE8A7D8&}por{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.16,0:00:40.54,Legenda,,0,0,0,,Cinquenta cristais,\Npágina por {\c&HE8A7D8&}página,{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.54,0:00:40.92,Legenda,,0,0,0,,Cinquenta cristais,\Npágina por página,\N{\c&HE8A7D8&}pra{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.92,0:00:41.22,Legenda,,0,0,0,,Cinquenta cristais,\Npágina por página,\Npra {\c&HE8A7D8&}estudar{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.22,0:00:41.48,Legenda,,0,0,0,,Cinquenta cristais,\Npágina por página,\Npra estudar {\c&HE8A7D8&}no{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.48,0:00:41.72,Legenda,,0,0,0,,Cinquenta cristais,\Npágina por página,\Npra estudar no {\c&HE8A7D8&}seu{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.72,0:00:43.00,Legenda,,0,0,0,,Cinquenta cristais,\Npágina por página,\Npra estudar no seu {\c&HE8A7D8&}ritmo.{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.68,0:00:42.78,Legenda,,0,0,0,,{\c&HE8A7D8&}E{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.78,0:00:42.90,Legenda,,0,0,0,,E {\c&HE8A7D8&}o{\c&HFFFFFF&}
+Dialogue: 0,0:00:42.90,0:00:43.14,Legenda,,0,0,0,,E o {\c&HE8A7D8&}baralho{\c&HFFFFFF&}
+Dialogue: 0,0:00:43.14,0:00:44.50,Legenda,,0,0,0,,E o baralho {\c&HE8A7D8&}cigano?{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.18,0:00:44.28,Legenda,,0,0,0,,{\c&HE8A7D8&}Ele{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.28,0:00:44.52,Legenda,,0,0,0,,Ele {\c&HE8A7D8&}nasceu{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.52,0:00:44.72,Legenda,,0,0,0,,Ele nasceu {\c&HE8A7D8&}de{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.72,0:00:44.82,Legenda,,0,0,0,,Ele nasceu de {\c&HE8A7D8&}uma{\c&HFFFFFF&}
+Dialogue: 0,0:00:44.82,0:00:45.32,Legenda,,0,0,0,,Ele nasceu de uma\N{\c&HE8A7D8&}votação{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.32,0:00:45.56,Legenda,,0,0,0,,Ele nasceu de uma\Nvotação {\c&HE8A7D8&}de{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.56,0:00:46.80,Legenda,,0,0,0,,Ele nasceu de uma\Nvotação de {\c&HE8A7D8&}vocês.{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.48,0:00:46.78,Legenda,,0,0,0,,{\c&HE8A7D8&}Vocês{\c&HFFFFFF&}
+Dialogue: 0,0:00:46.78,0:00:47.44,Legenda,,0,0,0,,Vocês {\c&HE8A7D8&}pediram,{\c&HFFFFFF&}
+Dialogue: 0,0:00:47.44,0:00:48.52,Legenda,,0,0,0,,Vocês pediram, {\c&HE8A7D8&}votaram,{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.52,0:00:48.62,Legenda,,0,0,0,,Vocês pediram, votaram,\N{\c&HE8A7D8&}e{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.62,0:00:48.82,Legenda,,0,0,0,,Vocês pediram, votaram,\Ne {\c&HE8A7D8&}agora{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.82,0:00:49.02,Legenda,,0,0,0,,Vocês pediram, votaram,\Ne agora {\c&HE8A7D8&}ele{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.02,0:00:49.20,Legenda,,0,0,0,,Vocês pediram, votaram,\Ne agora ele {\c&HE8A7D8&}está{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.20,0:00:49.40,Legenda,,0,0,0,,Vocês pediram, votaram,\Ne agora ele está {\c&HE8A7D8&}no{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.40,0:00:49.95,Legenda,,0,0,0,,Vocês pediram, votaram,\Ne agora ele está no\N{\c&HE8A7D8&}ar:{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.95,0:00:49.95,Legenda,,0,0,0,,Vocês pediram, votaram,\Ne agora ele está no\Nar: {\c&HE8A7D8&}trinta{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.95,0:00:49.95,Legenda,,0,0,0,,Vocês pediram, votaram,\Ne agora ele está no\Nar: trinta {\c&HE8A7D8&}e{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.95,0:00:50.50,Legenda,,0,0,0,,Vocês pediram, votaram,\Ne agora ele está no\Nar: trinta e {\c&HE8A7D8&}seis{\c&HFFFFFF&}
+Dialogue: 0,0:00:50.50,0:00:51.60,Legenda,,0,0,0,,Vocês pediram, votaram,\Ne agora ele está no\Nar: trinta e seis\N{\c&HE8A7D8&}cartas,{\c&HFFFFFF&}
+Dialogue: 0,0:00:51.60,0:00:52.00,Legenda,,0,0,0,,Vocês pediram, votaram,\Ne agora ele está no\Nar: trinta e seis\Ncartas, {\c&HE8A7D8&}tiragem{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.00,0:00:52.34,Legenda,,0,0,0,,Vocês pediram, votaram,\Ne agora ele está no\Nar: trinta e seis\Ncartas, tiragem {\c&HE8A7D8&}e{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.34,0:00:53.54,Legenda,,0,0,0,,Vocês pediram, votaram,\Ne agora ele está no\Nar: trinta e seis\Ncartas, tiragem e {\c&HE8A7D8&}treino.{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.22,0:00:53.44,Legenda,,0,0,0,,{\c&HE8A7D8&}A{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.44,0:00:53.78,Legenda,,0,0,0,,A {\c&HE8A7D8&}Roda{\c&HFFFFFF&}
+Dialogue: 0,0:00:53.78,0:00:54.04,Legenda,,0,0,0,,A Roda {\c&HE8A7D8&}é{\c&HFFFFFF&}
+Dialogue: 0,0:00:54.04,0:00:54.18,Legenda,,0,0,0,,A Roda é {\c&HE8A7D8&}o{\c&HFFFFFF&}
+Dialogue: 0,0:00:54.18,0:00:54.34,Legenda,,0,0,0,,A Roda é o {\c&HE8A7D8&}nosso{\c&HFFFFFF&}
+Dialogue: 0,0:00:54.34,0:00:54.62,Legenda,,0,0,0,,A Roda é o nosso\N{\c&HE8A7D8&}campo{\c&HFFFFFF&}
+Dialogue: 0,0:00:54.62,0:00:55.44,Legenda,,0,0,0,,A Roda é o nosso\Ncampo {\c&HE8A7D8&}comum.{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.12,0:00:55.64,Legenda,,0,0,0,,{\c&HE8A7D8&}É{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.64,0:00:55.82,Legenda,,0,0,0,,É {\c&HE8A7D8&}lá{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.82,0:00:55.92,Legenda,,0,0,0,,É lá {\c&HE8A7D8&}que{\c&HFFFFFF&}
+Dialogue: 0,0:00:55.92,0:00:56.16,Legenda,,0,0,0,,É lá que {\c&HE8A7D8&}a{\c&HFFFFFF&}
+Dialogue: 0,0:00:56.16,0:00:56.16,Legenda,,0,0,0,,É lá que a {\c&HE8A7D8&}gente{\c&HFFFFFF&}
+Dialogue: 0,0:00:56.16,0:00:56.44,Legenda,,0,0,0,,É lá que a gente {\c&HE8A7D8&}acende{\c&HFFFFFF&}
+Dialogue: 0,0:00:56.44,0:00:57.50,Legenda,,0,0,0,,É lá que a gente acende\N{\c&HE8A7D8&}vela,{\c&HFFFFFF&}
+Dialogue: 0,0:00:57.50,0:00:57.62,Legenda,,0,0,0,,É lá que a gente acende\Nvela, {\c&HE8A7D8&}vota{\c&HFFFFFF&}
+Dialogue: 0,0:00:57.62,0:00:57.78,Legenda,,0,0,0,,É lá que a gente acende\Nvela, vota {\c&HE8A7D8&}no{\c&HFFFFFF&}
+Dialogue: 0,0:00:57.78,0:00:58.14,Legenda,,0,0,0,,É lá que a gente acende\Nvela, vota no {\c&HE8A7D8&}próximo{\c&HFFFFFF&}
+Dialogue: 0,0:00:58.14,0:00:59.02,Legenda,,0,0,0,,É lá que a gente acende\Nvela, vota no próximo\N{\c&HE8A7D8&}passo{\c&HFFFFFF&}
+Dialogue: 0,0:00:59.02,0:00:59.14,Legenda,,0,0,0,,É lá que a gente acende\Nvela, vota no próximo\Npasso {\c&HE8A7D8&}e{\c&HFFFFFF&}
+Dialogue: 0,0:00:59.14,0:00:59.26,Legenda,,0,0,0,,É lá que a gente acende\Nvela, vota no próximo\Npasso e {\c&HE8A7D8&}vê{\c&HFFFFFF&}
+Dialogue: 0,0:00:59.26,0:00:59.44,Legenda,,0,0,0,,É lá que a gente acende\Nvela, vota no próximo\Npasso e vê {\c&HE8A7D8&}o{\c&HFFFFFF&}
+Dialogue: 0,0:00:59.44,0:00:59.56,Legenda,,0,0,0,,É lá que a gente acende\Nvela, vota no próximo\Npasso e vê o {\c&HE8A7D8&}campo{\c&HFFFFFF&}
+Dialogue: 0,0:00:59.56,0:01:01.04,Legenda,,0,0,0,,É lá que a gente acende\Nvela, vota no próximo\Npasso e vê o campo {\c&HE8A7D8&}florescer.{\c&HFFFFFF&}
+Dialogue: 0,0:01:00.72,0:01:00.88,Legenda,,0,0,0,,{\c&HE8A7D8&}Tem{\c&HFFFFFF&}
+Dialogue: 0,0:01:00.88,0:01:01.22,Legenda,,0,0,0,,Tem {\c&HE8A7D8&}lição{\c&HFFFFFF&}
+Dialogue: 0,0:01:01.22,0:01:02.26,Legenda,,0,0,0,,Tem lição {\c&HE8A7D8&}nova,{\c&HFFFFFF&}
+Dialogue: 0,0:01:02.26,0:01:02.28,Legenda,,0,0,0,,Tem lição nova, {\c&HE8A7D8&}a{\c&HFFFFFF&}
+Dialogue: 0,0:01:02.28,0:01:02.50,Legenda,,0,0,0,,Tem lição nova, a\N{\c&HE8A7D8&}visita{\c&HFFFFFF&}
+Dialogue: 0,0:01:02.50,0:01:02.76,Legenda,,0,0,0,,Tem lição nova, a\Nvisita {\c&HE8A7D8&}à{\c&HFFFFFF&}
+Dialogue: 0,0:01:02.76,0:01:04.18,Legenda,,0,0,0,,Tem lição nova, a\Nvisita à {\c&HE8A7D8&}benzedeira.{\c&HFFFFFF&}
+Dialogue: 0,0:01:03.86,0:01:03.94,Legenda,,0,0,0,,{\c&HE8A7D8&}Tem{\c&HFFFFFF&}
+Dialogue: 0,0:01:03.94,0:01:04.10,Legenda,,0,0,0,,Tem {\c&HE8A7D8&}a{\c&HFFFFFF&}
+Dialogue: 0,0:01:04.10,0:01:04.24,Legenda,,0,0,0,,Tem a {\c&HE8A7D8&}Roda{\c&HFFFFFF&}
+Dialogue: 0,0:01:04.24,0:01:04.52,Legenda,,0,0,0,,Tem a Roda {\c&HE8A7D8&}do{\c&HFFFFFF&}
+Dialogue: 0,0:01:04.52,0:01:04.78,Legenda,,0,0,0,,Tem a Roda do {\c&HE8A7D8&}Ano{\c&HFFFFFF&}
+Dialogue: 0,0:01:04.78,0:01:05.04,Legenda,,0,0,0,,Tem a Roda do Ano {\c&HE8A7D8&}pra{\c&HFFFFFF&}
+Dialogue: 0,0:01:05.04,0:01:05.46,Legenda,,0,0,0,,Tem a Roda do Ano pra\N{\c&HE8A7D8&}acompanhar{\c&HFFFFFF&}
+Dialogue: 0,0:01:05.46,0:01:05.78,Legenda,,0,0,0,,Tem a Roda do Ano pra\Nacompanhar {\c&HE8A7D8&}a{\c&HFFFFFF&}
+Dialogue: 0,0:01:05.78,0:01:06.72,Legenda,,0,0,0,,Tem a Roda do Ano pra\Nacompanhar a {\c&HE8A7D8&}lua,{\c&HFFFFFF&}
+Dialogue: 0,0:01:06.72,0:01:07.28,Legenda,,0,0,0,,Tem a Roda do Ano pra\Nacompanhar a lua, {\c&HE8A7D8&}encantamento{\c&HFFFFFF&}
+Dialogue: 0,0:01:07.28,0:01:07.84,Legenda,,0,0,0,,Tem a Roda do Ano pra\Nacompanhar a lua, encantamento\N{\c&HE8A7D8&}pra{\c&HFFFFFF&}
+Dialogue: 0,0:01:07.84,0:01:08.48,Legenda,,0,0,0,,Tem a Roda do Ano pra\Nacompanhar a lua, encantamento\Npra {\c&HE8A7D8&}sortear{\c&HFFFFFF&}
+Dialogue: 0,0:01:08.48,0:01:08.64,Legenda,,0,0,0,,Tem a Roda do Ano pra\Nacompanhar a lua, encantamento\Npra sortear {\c&HE8A7D8&}e{\c&HFFFFFF&}
+Dialogue: 0,0:01:08.64,0:01:08.72,Legenda,,0,0,0,,Tem a Roda do Ano pra\Nacompanhar a lua, encantamento\Npra sortear e {\c&HE8A7D8&}um{\c&HFFFFFF&}
+Dialogue: 0,0:01:08.72,0:01:09.20,Legenda,,0,0,0,,Tem a Roda do Ano pra\Nacompanhar a lua, encantamento\Npra sortear e um {\c&HE8A7D8&}cantinho{\c&HFFFFFF&}
+Dialogue: 0,0:01:09.20,0:01:09.20,Legenda,,0,0,0,,Tem a Roda do Ano pra\Nacompanhar a lua, encantamento\Npra sortear e um cantinho\N{\c&HE8A7D8&}pra{\c&HFFFFFF&}
+Dialogue: 0,0:01:09.20,0:01:09.20,Legenda,,0,0,0,,Tem a Roda do Ano pra\Nacompanhar a lua, encantamento\Npra sortear e um cantinho\Npra {\c&HE8A7D8&}anotar{\c&HFFFFFF&}
+Dialogue: 0,0:01:09.20,0:01:09.68,Legenda,,0,0,0,,Tem a Roda do Ano pra\Nacompanhar a lua, encantamento\Npra sortear e um cantinho\Npra anotar {\c&HE8A7D8&}as{\c&HFFFFFF&}
+Dialogue: 0,0:01:09.68,0:01:09.92,Legenda,,0,0,0,,Tem a Roda do Ano pra\Nacompanhar a lua, encantamento\Npra sortear e um cantinho\Npra anotar as {\c&HE8A7D8&}suas{\c&HFFFFFF&}
+Dialogue: 0,0:01:09.92,0:01:11.48,Legenda,,0,0,0,,Tem a Roda do Ano pra\Nacompanhar a lua, encantamento\Npra sortear e um cantinho\Npra anotar as suas {\c&HE8A7D8&}leituras.{\c&HFFFFFF&}
+Dialogue: 0,0:01:11.16,0:01:11.16,Legenda,,0,0,0,,{\c&HE8A7D8&}Tem{\c&HFFFFFF&}
+Dialogue: 0,0:01:11.16,0:01:11.48,Legenda,,0,0,0,,Tem {\c&HE8A7D8&}dicas{\c&HFFFFFF&}
+Dialogue: 0,0:01:11.48,0:01:12.02,Legenda,,0,0,0,,Tem dicas {\c&HE8A7D8&}minhas{\c&HFFFFFF&}
+Dialogue: 0,0:01:12.02,0:01:12.37,Legenda,,0,0,0,,Tem dicas minhas {\c&HE8A7D8&}e{\c&HFFFFFF&}
+Dialogue: 0,0:01:12.37,0:01:12.37,Legenda,,0,0,0,,Tem dicas minhas e {\c&HE8A7D8&}da{\c&HFFFFFF&}
+Dialogue: 0,0:01:12.37,0:01:12.72,Legenda,,0,0,0,,Tem dicas minhas e da\N{\c&HE8A7D8&}Érica{\c&HFFFFFF&}
+Dialogue: 0,0:01:12.72,0:01:13.42,Legenda,,0,0,0,,Tem dicas minhas e da\NÉrica {\c&HE8A7D8&}espalhadas{\c&HFFFFFF&}
+Dialogue: 0,0:01:13.42,0:01:13.80,Legenda,,0,0,0,,Tem dicas minhas e da\NÉrica espalhadas {\c&HE8A7D8&}pelas{\c&HFFFFFF&}
+Dialogue: 0,0:01:13.80,0:01:15.18,Legenda,,0,0,0,,Tem dicas minhas e da\NÉrica espalhadas pelas {\c&HE8A7D8&}lições.{\c&HFFFFFF&}
+Dialogue: 0,0:01:14.86,0:01:15.00,Legenda,,0,0,0,,{\c&HE8A7D8&}Tem{\c&HFFFFFF&}
+Dialogue: 0,0:01:15.00,0:01:15.14,Legenda,,0,0,0,,Tem {\c&HE8A7D8&}a{\c&HFFFFFF&}
+Dialogue: 0,0:01:15.14,0:01:15.34,Legenda,,0,0,0,,Tem a {\c&HE8A7D8&}página{\c&HFFFFFF&}
+Dialogue: 0,0:01:15.34,0:01:15.64,Legenda,,0,0,0,,Tem a página {\c&HE8A7D8&}que{\c&HFFFFFF&}
+Dialogue: 0,0:01:15.64,0:01:15.90,Legenda,,0,0,0,,Tem a página que {\c&HE8A7D8&}conta{\c&HFFFFFF&}
+Dialogue: 0,0:01:15.90,0:01:16.34,Legenda,,0,0,0,,Tem a página que conta\N{\c&HE8A7D8&}por{\c&HFFFFFF&}
+Dialogue: 0,0:01:16.34,0:01:16.56,Legenda,,0,0,0,,Tem a página que conta\Npor {\c&HE8A7D8&}que{\c&HFFFFFF&}
+Dialogue: 0,0:01:16.56,0:01:16.76,Legenda,,0,0,0,,Tem a página que conta\Npor que {\c&HE8A7D8&}o{\c&HFFFFFF&}
+Dialogue: 0,0:01:16.76,0:01:16.96,Legenda,,0,0,0,,Tem a página que conta\Npor que o {\c&HE8A7D8&}Urzal{\c&HFFFFFF&}
+Dialogue: 0,0:01:16.96,0:01:18.34,Legenda,,0,0,0,,Tem a página que conta\Npor que o Urzal {\c&HE8A7D8&}existe.{\c&HFFFFFF&}
+Dialogue: 0,0:01:18.02,0:01:18.22,Legenda,,0,0,0,,{\c&HE8A7D8&}E{\c&HFFFFFF&}
+Dialogue: 0,0:01:18.22,0:01:18.54,Legenda,,0,0,0,,E {\c&HE8A7D8&}a{\c&HFFFFFF&}
+Dialogue: 0,0:01:18.54,0:01:18.86,Legenda,,0,0,0,,E a {\c&HE8A7D8&}Giesta{\c&HFFFFFF&}
+Dialogue: 0,0:01:18.86,0:01:19.12,Legenda,,0,0,0,,E a Giesta {\c&HE8A7D8&}ganhou{\c&HFFFFFF&}
+Dialogue: 0,0:01:19.12,0:01:19.32,Legenda,,0,0,0,,E a Giesta ganhou {\c&HE8A7D8&}um{\c&HFFFFFF&}
+Dialogue: 0,0:01:19.32,0:01:19.56,Legenda,,0,0,0,,E a Giesta ganhou um {\c&HE8A7D8&}ícone{\c&HFFFFFF&}
+Dialogue: 0,0:01:19.56,0:01:20.04,Legenda,,0,0,0,,E a Giesta ganhou um ícone\N{\c&HE8A7D8&}novo,{\c&HFFFFFF&}
+Dialogue: 0,0:01:20.04,0:01:20.56,Legenda,,0,0,0,,E a Giesta ganhou um ícone\Nnovo, {\c&HE8A7D8&}no{\c&HFFFFFF&}
+Dialogue: 0,0:01:20.56,0:01:20.94,Legenda,,0,0,0,,E a Giesta ganhou um ícone\Nnovo, no {\c&HE8A7D8&}site{\c&HFFFFFF&}
+Dialogue: 0,0:01:20.94,0:01:21.30,Legenda,,0,0,0,,E a Giesta ganhou um ícone\Nnovo, no site {\c&HE8A7D8&}e{\c&HFFFFFF&}
+Dialogue: 0,0:01:21.30,0:01:21.46,Legenda,,0,0,0,,E a Giesta ganhou um ícone\Nnovo, no site e {\c&HE8A7D8&}no{\c&HFFFFFF&}
+Dialogue: 0,0:01:21.46,0:01:22.94,Legenda,,0,0,0,,E a Giesta ganhou um ícone\Nnovo, no site e no {\c&HE8A7D8&}celular.{\c&HFFFFFF&}
+Dialogue: 0,0:01:22.62,0:01:22.70,Legenda,,0,0,0,,{\c&HE8A7D8&}E{\c&HFFFFFF&}
+Dialogue: 0,0:01:22.70,0:01:22.86,Legenda,,0,0,0,,E {\c&HE8A7D8&}tem{\c&HFFFFFF&}
+Dialogue: 0,0:01:22.86,0:01:23.06,Legenda,,0,0,0,,E tem {\c&HE8A7D8&}uma{\c&HFFFFFF&}
+Dialogue: 0,0:01:23.06,0:01:23.30,Legenda,,0,0,0,,E tem uma {\c&HE8A7D8&}coisa{\c&HFFFFFF&}
+Dialogue: 0,0:01:23.30,0:01:23.50,Legenda,,0,0,0,,E tem uma coisa\N{\c&HE8A7D8&}que{\c&HFFFFFF&}
+Dialogue: 0,0:01:23.50,0:01:23.60,Legenda,,0,0,0,,E tem uma coisa\Nque {\c&HE8A7D8&}me{\c&HFFFFFF&}
+Dialogue: 0,0:01:23.60,0:01:24.22,Legenda,,0,0,0,,E tem uma coisa\Nque me {\c&HE8A7D8&}deixa{\c&HFFFFFF&}
+Dialogue: 0,0:01:24.22,0:01:24.74,Legenda,,0,0,0,,E tem uma coisa\Nque me deixa {\c&HE8A7D8&}boba.{\c&HFFFFFF&}
+Dialogue: 0,0:01:24.42,0:01:24.86,Legenda,,0,0,0,,{\c&HE8A7D8&}O{\c&HFFFFFF&}
+Dialogue: 0,0:01:24.86,0:01:25.30,Legenda,,0,0,0,,O {\c&HE8A7D8&}Urzal{\c&HFFFFFF&}
+Dialogue: 0,0:01:25.30,0:01:25.74,Legenda,,0,0,0,,O Urzal {\c&HE8A7D8&}ganhou{\c&HFFFFFF&}
+Dialogue: 0,0:01:25.74,0:01:26.20,Legenda,,0,0,0,,O Urzal ganhou {\c&HE8A7D8&}um{\c&HFFFFFF&}
+Dialogue: 0,0:01:26.20,0:01:26.44,Legenda,,0,0,0,,O Urzal ganhou um\N{\c&HE8A7D8&}Mural{\c&HFFFFFF&}
+Dialogue: 0,0:01:26.44,0:01:26.68,Legenda,,0,0,0,,O Urzal ganhou um\NMural {\c&HE8A7D8&}de{\c&HFFFFFF&}
+Dialogue: 0,0:01:26.68,0:01:28.30,Legenda,,0,0,0,,O Urzal ganhou um\NMural de {\c&HE8A7D8&}Agradecimentos.{\c&HFFFFFF&}
+Dialogue: 0,0:01:27.98,0:01:28.10,Legenda,,0,0,0,,{\c&HE8A7D8&}É{\c&HFFFFFF&}
+Dialogue: 0,0:01:28.10,0:01:28.32,Legenda,,0,0,0,,É {\c&HE8A7D8&}onde{\c&HFFFFFF&}
+Dialogue: 0,0:01:28.32,0:01:28.62,Legenda,,0,0,0,,É onde {\c&HE8A7D8&}mora{\c&HFFFFFF&}
+Dialogue: 0,0:01:28.62,0:01:28.80,Legenda,,0,0,0,,É onde mora {\c&HE8A7D8&}o{\c&HFFFFFF&}
+Dialogue: 0,0:01:28.80,0:01:29.06,Legenda,,0,0,0,,É onde mora o {\c&HE8A7D8&}nome{\c&HFFFFFF&}
+Dialogue: 0,0:01:29.06,0:01:29.28,Legenda,,0,0,0,,É onde mora o nome {\c&HE8A7D8&}de{\c&HFFFFFF&}
+Dialogue: 0,0:01:29.28,0:01:29.42,Legenda,,0,0,0,,É onde mora o nome de\N{\c&HE8A7D8&}quem{\c&HFFFFFF&}
+Dialogue: 0,0:01:29.42,0:01:29.86,Legenda,,0,0,0,,É onde mora o nome de\Nquem {\c&HE8A7D8&}ajuda{\c&HFFFFFF&}
+Dialogue: 0,0:01:29.86,0:01:30.10,Legenda,,0,0,0,,É onde mora o nome de\Nquem ajuda {\c&HE8A7D8&}ele{\c&HFFFFFF&}
+Dialogue: 0,0:01:30.10,0:01:30.22,Legenda,,0,0,0,,É onde mora o nome de\Nquem ajuda ele {\c&HE8A7D8&}a{\c&HFFFFFF&}
+Dialogue: 0,0:01:30.22,0:01:31.54,Legenda,,0,0,0,,É onde mora o nome de\Nquem ajuda ele a {\c&HE8A7D8&}crescer.{\c&HFFFFFF&}
+Dialogue: 0,0:01:31.22,0:01:31.42,Legenda,,0,0,0,,{\c&HE8A7D8&}A{\c&HFFFFFF&}
+Dialogue: 0,0:01:31.42,0:01:31.62,Legenda,,0,0,0,,A {\c&HE8A7D8&}Memi{\c&HFFFFFF&}
+Dialogue: 0,0:01:31.62,0:01:32.06,Legenda,,0,0,0,,A Memi {\c&HE8A7D8&}contou{\c&HFFFFFF&}
+Dialogue: 0,0:01:32.06,0:01:32.34,Legenda,,0,0,0,,A Memi contou {\c&HE8A7D8&}como{\c&HFFFFFF&}
+Dialogue: 0,0:01:32.34,0:01:32.48,Legenda,,0,0,0,,A Memi contou como {\c&HE8A7D8&}a{\c&HFFFFFF&}
+Dialogue: 0,0:01:32.48,0:01:32.64,Legenda,,0,0,0,,A Memi contou como a\N{\c&HE8A7D8&}mãe{\c&HFFFFFF&}
+Dialogue: 0,0:01:32.64,0:01:32.94,Legenda,,0,0,0,,A Memi contou como a\Nmãe {\c&HE8A7D8&}dela{\c&HFFFFFF&}
+Dialogue: 0,0:01:32.94,0:01:33.23,Legenda,,0,0,0,,A Memi contou como a\Nmãe dela {\c&HE8A7D8&}defuma{\c&HFFFFFF&}
+Dialogue: 0,0:01:33.23,0:01:33.52,Legenda,,0,0,0,,A Memi contou como a\Nmãe dela defuma {\c&HE8A7D8&}a{\c&HFFFFFF&}
+Dialogue: 0,0:01:33.52,0:01:33.90,Legenda,,0,0,0,,A Memi contou como a\Nmãe dela defuma a\N{\c&HE8A7D8&}casa{\c&HFFFFFF&}
+Dialogue: 0,0:01:33.90,0:01:34.37,Legenda,,0,0,0,,A Memi contou como a\Nmãe dela defuma a\Ncasa {\c&HE8A7D8&}com{\c&HFFFFFF&}
+Dialogue: 0,0:01:34.37,0:01:34.84,Legenda,,0,0,0,,A Memi contou como a\Nmãe dela defuma a\Ncasa com {\c&HE8A7D8&}arruda{\c&HFFFFFF&}
+Dialogue: 0,0:01:34.84,0:01:35.06,Legenda,,0,0,0,,A Memi contou como a\Nmãe dela defuma a\Ncasa com arruda {\c&HE8A7D8&}e{\c&HFFFFFF&}
+Dialogue: 0,0:01:35.06,0:01:36.14,Legenda,,0,0,0,,A Memi contou como a\Nmãe dela defuma a\Ncasa com arruda e {\c&HE8A7D8&}guiné.{\c&HFFFFFF&}
+Dialogue: 0,0:01:35.82,0:01:35.82,Legenda,,0,0,0,,{\c&HE8A7D8&}A{\c&HFFFFFF&}
+Dialogue: 0,0:01:35.82,0:01:36.58,Legenda,,0,0,0,,A {\c&HE8A7D8&}Kitty{\c&HFFFFFF&}
+Dialogue: 0,0:01:36.58,0:01:36.86,Legenda,,0,0,0,,A Kitty {\c&HE8A7D8&}contou{\c&HFFFFFF&}
+Dialogue: 0,0:01:36.86,0:01:37.61,Legenda,,0,0,0,,A Kitty contou {\c&HE8A7D8&}das{\c&HFFFFFF&}
+Dialogue: 0,0:01:37.61,0:01:38.36,Legenda,,0,0,0,,A Kitty contou das\N{\c&HE8A7D8&}espadas-de-são-jorge{\c&HFFFFFF&}
+Dialogue: 0,0:01:38.36,0:01:38.58,Legenda,,0,0,0,,A Kitty contou das\Nespadas-de-são-jorge\N{\c&HE8A7D8&}na{\c&HFFFFFF&}
+Dialogue: 0,0:01:38.58,0:01:38.78,Legenda,,0,0,0,,A Kitty contou das\Nespadas-de-são-jorge\Nna {\c&HE8A7D8&}porta{\c&HFFFFFF&}
+Dialogue: 0,0:01:38.78,0:01:39.06,Legenda,,0,0,0,,A Kitty contou das\Nespadas-de-são-jorge\Nna porta {\c&HE8A7D8&}de{\c&HFFFFFF&}
+Dialogue: 0,0:01:39.06,0:01:39.98,Legenda,,0,0,0,,A Kitty contou das\Nespadas-de-são-jorge\Nna porta de {\c&HE8A7D8&}casa.{\c&HFFFFFF&}
+Dialogue: 0,0:01:39.66,0:01:39.78,Legenda,,0,0,0,,{\c&HE8A7D8&}E{\c&HFFFFFF&}
+Dialogue: 0,0:01:39.78,0:01:39.90,Legenda,,0,0,0,,E {\c&HE8A7D8&}uma{\c&HFFFFFF&}
+Dialogue: 0,0:01:39.90,0:01:40.54,Legenda,,0,0,0,,E uma {\c&HE8A7D8&}pessoa,{\c&HFFFFFF&}
+Dialogue: 0,0:01:40.54,0:01:40.94,Legenda,,0,0,0,,E uma pessoa, {\c&HE8A7D8&}que{\c&HFFFFFF&}
+Dialogue: 0,0:01:40.94,0:01:41.12,Legenda,,0,0,0,,E uma pessoa, que {\c&HE8A7D8&}nem{\c&HFFFFFF&}
+Dialogue: 0,0:01:41.12,0:01:41.44,Legenda,,0,0,0,,E uma pessoa, que nem\N{\c&HE8A7D8&}deixou{\c&HFFFFFF&}
+Dialogue: 0,0:01:41.44,0:01:41.60,Legenda,,0,0,0,,E uma pessoa, que nem\Ndeixou {\c&HE8A7D8&}o{\c&HFFFFFF&}
+Dialogue: 0,0:01:41.60,0:01:42.24,Legenda,,0,0,0,,E uma pessoa, que nem\Ndeixou o {\c&HE8A7D8&}nome,{\c&HFFFFFF&}
+Dialogue: 0,0:01:42.24,0:01:42.42,Legenda,,0,0,0,,E uma pessoa, que nem\Ndeixou o nome, {\c&HE8A7D8&}deu{\c&HFFFFFF&}
+Dialogue: 0,0:01:42.42,0:01:42.54,Legenda,,0,0,0,,E uma pessoa, que nem\Ndeixou o nome, deu {\c&HE8A7D8&}a{\c&HFFFFFF&}
+Dialogue: 0,0:01:42.54,0:01:42.90,Legenda,,0,0,0,,E uma pessoa, que nem\Ndeixou o nome, deu a\N{\c&HE8A7D8&}ideia{\c&HFFFFFF&}
+Dialogue: 0,0:01:42.90,0:01:43.36,Legenda,,0,0,0,,E uma pessoa, que nem\Ndeixou o nome, deu a\Nideia {\c&HE8A7D8&}de{\c&HFFFFFF&}
+Dialogue: 0,0:01:43.36,0:01:43.46,Legenda,,0,0,0,,E uma pessoa, que nem\Ndeixou o nome, deu a\Nideia de {\c&HE8A7D8&}a{\c&HFFFFFF&}
+Dialogue: 0,0:01:43.46,0:01:43.89,Legenda,,0,0,0,,E uma pessoa, que nem\Ndeixou o nome, deu a\Nideia de a {\c&HE8A7D8&}biblioteca{\c&HFFFFFF&}
+Dialogue: 0,0:01:43.89,0:01:44.32,Legenda,,0,0,0,,E uma pessoa, que nem\Ndeixou o nome, deu a\Nideia de a biblioteca\N{\c&HE8A7D8&}virar{\c&HFFFFFF&}
+Dialogue: 0,0:01:44.32,0:01:45.24,Legenda,,0,0,0,,E uma pessoa, que nem\Ndeixou o nome, deu a\Nideia de a biblioteca\Nvirar {\c&HE8A7D8&}livros.{\c&HFFFFFF&}
+Dialogue: 0,0:01:45.24,0:01:46.48,Legenda,,0,0,0,,E uma pessoa, que nem\Ndeixou o nome, deu a\Nideia de a biblioteca\Nvirar livros. {\c&HE8A7D8&}Virou.{\c&HFFFFFF&}
+Dialogue: 0,0:01:46.16,0:01:46.40,Legenda,,0,0,0,,{\c&HE8A7D8&}Quem{\c&HFFFFFF&}
+Dialogue: 0,0:01:46.40,0:01:46.72,Legenda,,0,0,0,,Quem {\c&HE8A7D8&}quiser{\c&HFFFFFF&}
+Dialogue: 0,0:01:46.72,0:01:47.12,Legenda,,0,0,0,,Quem quiser {\c&HE8A7D8&}ajudar{\c&HFFFFFF&}
+Dialogue: 0,0:01:47.12,0:01:47.38,Legenda,,0,0,0,,Quem quiser ajudar {\c&HE8A7D8&}a{\c&HFFFFFF&}
+Dialogue: 0,0:01:47.38,0:01:47.50,Legenda,,0,0,0,,Quem quiser ajudar a\N{\c&HE8A7D8&}manter{\c&HFFFFFF&}
+Dialogue: 0,0:01:47.50,0:01:47.78,Legenda,,0,0,0,,Quem quiser ajudar a\Nmanter {\c&HE8A7D8&}o{\c&HFFFFFF&}
+Dialogue: 0,0:01:47.78,0:01:48.06,Legenda,,0,0,0,,Quem quiser ajudar a\Nmanter o {\c&HE8A7D8&}Urzal{\c&HFFFFFF&}
+Dialogue: 0,0:01:48.06,0:01:48.38,Legenda,,0,0,0,,Quem quiser ajudar a\Nmanter o Urzal {\c&HE8A7D8&}no{\c&HFFFFFF&}
+Dialogue: 0,0:01:48.38,0:01:48.70,Legenda,,0,0,0,,Quem quiser ajudar a\Nmanter o Urzal no {\c&HE8A7D8&}ar,{\c&HFFFFFF&}
+Dialogue: 0,0:01:48.70,0:01:49.06,Legenda,,0,0,0,,Quem quiser ajudar a\Nmanter o Urzal no ar,\N{\c&HE8A7D8&}agora{\c&HFFFFFF&}
+Dialogue: 0,0:01:49.06,0:01:49.38,Legenda,,0,0,0,,Quem quiser ajudar a\Nmanter o Urzal no ar,\Nagora {\c&HE8A7D8&}tem{\c&HFFFFFF&}
+Dialogue: 0,0:01:49.38,0:01:49.62,Legenda,,0,0,0,,Quem quiser ajudar a\Nmanter o Urzal no ar,\Nagora tem {\c&HE8A7D8&}a{\c&HFFFFFF&}
+Dialogue: 0,0:01:49.62,0:01:49.84,Legenda,,0,0,0,,Quem quiser ajudar a\Nmanter o Urzal no ar,\Nagora tem a {\c&HE8A7D8&}página{\c&HFFFFFF&}
+Dialogue: 0,0:01:49.84,0:01:50.08,Legenda,,0,0,0,,Quem quiser ajudar a\Nmanter o Urzal no ar,\Nagora tem a página {\c&HE8A7D8&}de{\c&HFFFFFF&}
+Dialogue: 0,0:01:50.08,0:01:50.82,Legenda,,0,0,0,,Quem quiser ajudar a\Nmanter o Urzal no ar,\Nagora tem a página de {\c&HE8A7D8&}apoio.{\c&HFFFFFF&}
+Dialogue: 0,0:01:50.50,0:01:51.04,Legenda,,0,0,0,,{\c&HE8A7D8&}Sem{\c&HFFFFFF&}
+Dialogue: 0,0:01:51.04,0:01:51.94,Legenda,,0,0,0,,Sem {\c&HE8A7D8&}anúncio,{\c&HFFFFFF&}
+Dialogue: 0,0:01:51.94,0:01:52.06,Legenda,,0,0,0,,Sem anúncio, {\c&HE8A7D8&}sem{\c&HFFFFFF&}
+Dialogue: 0,0:01:52.06,0:01:52.34,Legenda,,0,0,0,,Sem anúncio, sem\N{\c&HE8A7D8&}vender{\c&HFFFFFF&}
+Dialogue: 0,0:01:52.34,0:01:52.64,Legenda,,0,0,0,,Sem anúncio, sem\Nvender {\c&HE8A7D8&}dado{\c&HFFFFFF&}
+Dialogue: 0,0:01:52.64,0:01:52.84,Legenda,,0,0,0,,Sem anúncio, sem\Nvender dado {\c&HE8A7D8&}de{\c&HFFFFFF&}
+Dialogue: 0,0:01:52.84,0:01:53.72,Legenda,,0,0,0,,Sem anúncio, sem\Nvender dado de {\c&HE8A7D8&}ninguém.{\c&HFFFFFF&}
+Dialogue: 0,0:01:53.72,0:01:53.84,Legenda,,0,0,0,,Sem anúncio, sem\Nvender dado de ninguém.\N{\c&HE8A7D8&}Como{\c&HFFFFFF&}
+Dialogue: 0,0:01:53.84,0:01:54.12,Legenda,,0,0,0,,Sem anúncio, sem\Nvender dado de ninguém.\NComo {\c&HE8A7D8&}ele{\c&HFFFFFF&}
+Dialogue: 0,0:01:54.12,0:01:54.48,Legenda,,0,0,0,,Sem anúncio, sem\Nvender dado de ninguém.\NComo ele {\c&HE8A7D8&}sempre{\c&HFFFFFF&}
+Dialogue: 0,0:01:54.48,0:01:55.72,Legenda,,0,0,0,,Sem anúncio, sem\Nvender dado de ninguém.\NComo ele sempre {\c&HE8A7D8&}foi.{\c&HFFFFFF&}
+Dialogue: 0,0:01:55.40,0:01:55.62,Legenda,,0,0,0,,{\c&HE8A7D8&}Agora{\c&HFFFFFF&}
+Dialogue: 0,0:01:55.62,0:01:56.07,Legenda,,0,0,0,,Agora {\c&HE8A7D8&}são{\c&HFFFFFF&}
+Dialogue: 0,0:01:56.07,0:01:56.52,Legenda,,0,0,0,,Agora são {\c&HE8A7D8&}sessenta{\c&HFFFFFF&}
+Dialogue: 0,0:01:56.52,0:01:57.33,Legenda,,0,0,0,,Agora são sessenta {\c&HE8A7D8&}lições,{\c&HFFFFFF&}
+Dialogue: 0,0:01:57.33,0:01:57.33,Legenda,,0,0,0,,Agora são sessenta lições,\N{\c&HE8A7D8&}setenta{\c&HFFFFFF&}
+Dialogue: 0,0:01:57.33,0:01:57.33,Legenda,,0,0,0,,Agora são sessenta lições,\Nsetenta {\c&HE8A7D8&}e{\c&HFFFFFF&}
+Dialogue: 0,0:01:57.33,0:01:58.14,Legenda,,0,0,0,,Agora são sessenta lições,\Nsetenta e {\c&HE8A7D8&}oito{\c&HFFFFFF&}
+Dialogue: 0,0:01:58.14,0:01:58.70,Legenda,,0,0,0,,Agora são sessenta lições,\Nsetenta e oito {\c&HE8A7D8&}cartas{\c&HFFFFFF&}
+Dialogue: 0,0:01:58.70,0:01:58.86,Legenda,,0,0,0,,Agora são sessenta lições,\Nsetenta e oito cartas {\c&HE8A7D8&}de{\c&HFFFFFF&}
+Dialogue: 0,0:01:58.86,0:01:59.46,Legenda,,0,0,0,,Agora são sessenta lições,\Nsetenta e oito cartas de\N{\c&HE8A7D8&}tarô,{\c&HFFFFFF&}
+Dialogue: 0,0:01:59.46,0:02:00.06,Legenda,,0,0,0,,Agora são sessenta lições,\Nsetenta e oito cartas de\Ntarô, {\c&HE8A7D8&}cinquenta{\c&HFFFFFF&}
+Dialogue: 0,0:02:00.06,0:02:00.86,Legenda,,0,0,0,,Agora são sessenta lições,\Nsetenta e oito cartas de\Ntarô, cinquenta {\c&HE8A7D8&}cristais,{\c&HFFFFFF&}
+Dialogue: 0,0:02:00.86,0:02:00.86,Legenda,,0,0,0,,Agora são sessenta lições,\Nsetenta e oito cartas de\Ntarô, cinquenta cristais,\N{\c&HE8A7D8&}cinquenta{\c&HFFFFFF&}
+Dialogue: 0,0:02:00.86,0:02:00.86,Legenda,,0,0,0,,Agora são sessenta lições,\Nsetenta e oito cartas de\Ntarô, cinquenta cristais,\Ncinquenta {\c&HE8A7D8&}e{\c&HFFFFFF&}
+Dialogue: 0,0:02:00.86,0:02:01.66,Legenda,,0,0,0,,Agora são sessenta lições,\Nsetenta e oito cartas de\Ntarô, cinquenta cristais,\Ncinquenta e {\c&HE8A7D8&}seis{\c&HFFFFFF&}
+Dialogue: 0,0:02:01.66,0:02:02.72,Legenda,,0,0,0,,Agora são sessenta lições,\Nsetenta e oito cartas de\Ntarô, cinquenta cristais,\Ncinquenta e seis {\c&HE8A7D8&}ervas{\c&HFFFFFF&}
+Dialogue: 0,0:02:02.72,0:02:03.03,Legenda,,0,0,0,,Agora são sessenta lições,\Nsetenta e oito cartas de\Ntarô, cinquenta cristais,\Ncinquenta e seis ervas {\c&HE8A7D8&}e{\c&HFFFFFF&}
+Dialogue: 0,0:02:03.03,0:02:03.03,Legenda,,0,0,0,,Agora são sessenta lições,\Nsetenta e oito cartas de\Ntarô, cinquenta cristais,\Ncinquenta e seis ervas e\N{\c&HE8A7D8&}trinta{\c&HFFFFFF&}
+Dialogue: 0,0:02:03.03,0:02:03.03,Legenda,,0,0,0,,Agora são sessenta lições,\Nsetenta e oito cartas de\Ntarô, cinquenta cristais,\Ncinquenta e seis ervas e\Ntrinta {\c&HE8A7D8&}e{\c&HFFFFFF&}
+Dialogue: 0,0:02:03.03,0:02:03.34,Legenda,,0,0,0,,Agora são sessenta lições,\Nsetenta e oito cartas de\Ntarô, cinquenta cristais,\Ncinquenta e seis ervas e\Ntrinta e {\c&HE8A7D8&}sete{\c&HFFFFFF&}
+Dialogue: 0,0:02:03.34,0:02:03.97,Legenda,,0,0,0,,Agora são sessenta lições,\Nsetenta e oito cartas de\Ntarô, cinquenta cristais,\Ncinquenta e seis ervas e\Ntrinta e sete {\c&HE8A7D8&}feitiços{\c&HFFFFFF&}
+Dialogue: 0,0:02:03.97,0:02:04.92,Legenda,,0,0,0,,Agora são sessenta lições,\Nsetenta e oito cartas de\Ntarô, cinquenta cristais,\Ncinquenta e seis ervas e\Ntrinta e sete feitiços {\c&HE8A7D8&}guiados.{\c&HFFFFFF&}
+Dialogue: 0,0:02:04.60,0:02:04.82,Legenda,,0,0,0,,{\c&HE8A7D8&}Tudo{\c&HFFFFFF&}
+Dialogue: 0,0:02:04.82,0:02:05.62,Legenda,,0,0,0,,Tudo {\c&HE8A7D8&}aberto.{\c&HFFFFFF&}
+Dialogue: 0,0:02:05.62,0:02:06.27,Legenda,,0,0,0,,Tudo aberto. {\c&HE8A7D8&}Tudo{\c&HFFFFFF&}
+Dialogue: 0,0:02:06.27,0:02:06.27,Legenda,,0,0,0,,Tudo aberto. Tudo {\c&HE8A7D8&}de{\c&HFFFFFF&}
+Dialogue: 0,0:02:06.27,0:02:06.92,Legenda,,0,0,0,,Tudo aberto. Tudo de\N{\c&HE8A7D8&}graça.{\c&HFFFFFF&}
+Dialogue: 0,0:02:06.92,0:02:07.22,Legenda,,0,0,0,,Tudo aberto. Tudo de\Ngraça. {\c&HE8A7D8&}Como{\c&HFFFFFF&}
+Dialogue: 0,0:02:07.22,0:02:07.58,Legenda,,0,0,0,,Tudo aberto. Tudo de\Ngraça. Como {\c&HE8A7D8&}sempre{\c&HFFFFFF&}
+Dialogue: 0,0:02:07.58,0:02:07.88,Legenda,,0,0,0,,Tudo aberto. Tudo de\Ngraça. Como sempre {\c&HE8A7D8&}vai{\c&HFFFFFF&}
+Dialogue: 0,0:02:07.88,0:02:09.06,Legenda,,0,0,0,,Tudo aberto. Tudo de\Ngraça. Como sempre vai {\c&HE8A7D8&}ser.{\c&HFFFFFF&}
+Dialogue: 0,0:02:08.74,0:02:08.92,Legenda,,0,0,0,,{\c&HE8A7D8&}Esse{\c&HFFFFFF&}
+Dialogue: 0,0:02:08.92,0:02:09.16,Legenda,,0,0,0,,Esse {\c&HE8A7D8&}vídeo{\c&HFFFFFF&}
+Dialogue: 0,0:02:09.16,0:02:09.31,Legenda,,0,0,0,,Esse vídeo {\c&HE8A7D8&}é{\c&HFFFFFF&}
+Dialogue: 0,0:02:09.31,0:02:09.46,Legenda,,0,0,0,,Esse vídeo é {\c&HE8A7D8&}pra{\c&HFFFFFF&}
+Dialogue: 0,0:02:09.46,0:02:11.02,Legenda,,0,0,0,,Esse vídeo é pra {\c&HE8A7D8&}agradecer.{\c&HFFFFFF&}
+Dialogue: 0,0:02:10.70,0:02:10.93,Legenda,,0,0,0,,{\c&HE8A7D8&}Obrigada{\c&HFFFFFF&}
+Dialogue: 0,0:02:10.93,0:02:11.16,Legenda,,0,0,0,,Obrigada {\c&HE8A7D8&}a{\c&HFFFFFF&}
+Dialogue: 0,0:02:11.16,0:02:11.30,Legenda,,0,0,0,,Obrigada a {\c&HE8A7D8&}quem{\c&HFFFFFF&}
+Dialogue: 0,0:02:11.30,0:02:11.97,Legenda,,0,0,0,,Obrigada a quem\N{\c&HE8A7D8&}comentou,{\c&HFFFFFF&}
+Dialogue: 0,0:02:11.97,0:02:12.64,Legenda,,0,0,0,,Obrigada a quem\Ncomentou, {\c&HE8A7D8&}salvou{\c&HFFFFFF&}
+Dialogue: 0,0:02:12.64,0:02:12.88,Legenda,,0,0,0,,Obrigada a quem\Ncomentou, salvou {\c&HE8A7D8&}e{\c&HFFFFFF&}
+Dialogue: 0,0:02:12.88,0:02:13.28,Legenda,,0,0,0,,Obrigada a quem\Ncomentou, salvou e\N{\c&HE8A7D8&}mostrou{\c&HFFFFFF&}
+Dialogue: 0,0:02:13.28,0:02:13.57,Legenda,,0,0,0,,Obrigada a quem\Ncomentou, salvou e\Nmostrou {\c&HE8A7D8&}o{\c&HFFFFFF&}
+Dialogue: 0,0:02:13.57,0:02:13.57,Legenda,,0,0,0,,Obrigada a quem\Ncomentou, salvou e\Nmostrou o {\c&HE8A7D8&}Urzal{\c&HFFFFFF&}
+Dialogue: 0,0:02:13.57,0:02:13.86,Legenda,,0,0,0,,Obrigada a quem\Ncomentou, salvou e\Nmostrou o Urzal {\c&HE8A7D8&}pra{\c&HFFFFFF&}
+Dialogue: 0,0:02:13.86,0:02:15.00,Legenda,,0,0,0,,Obrigada a quem\Ncomentou, salvou e\Nmostrou o Urzal pra {\c&HE8A7D8&}alguém.{\c&HFFFFFF&}
+Dialogue: 0,0:02:14.68,0:02:14.90,Legenda,,0,0,0,,{\c&HE8A7D8&}Obrigada{\c&HFFFFFF&}
+Dialogue: 0,0:02:14.90,0:02:15.12,Legenda,,0,0,0,,Obrigada {\c&HE8A7D8&}a{\c&HFFFFFF&}
+Dialogue: 0,0:02:15.12,0:02:15.65,Legenda,,0,0,0,,Obrigada a {\c&HE8A7D8&}quem{\c&HFFFFFF&}
+Dialogue: 0,0:02:15.65,0:02:16.18,Legenda,,0,0,0,,Obrigada a quem {\c&HE8A7D8&}vota,{\c&HFFFFFF&}
+Dialogue: 0,0:02:16.18,0:02:16.30,Legenda,,0,0,0,,Obrigada a quem vota,\N{\c&HE8A7D8&}acende{\c&HFFFFFF&}
+Dialogue: 0,0:02:16.30,0:02:16.54,Legenda,,0,0,0,,Obrigada a quem vota,\Nacende {\c&HE8A7D8&}uma{\c&HFFFFFF&}
+Dialogue: 0,0:02:16.54,0:02:17.02,Legenda,,0,0,0,,Obrigada a quem vota,\Nacende uma {\c&HE8A7D8&}vela{\c&HFFFFFF&}
+Dialogue: 0,0:02:17.02,0:02:17.24,Legenda,,0,0,0,,Obrigada a quem vota,\Nacende uma vela {\c&HE8A7D8&}e{\c&HFFFFFF&}
+Dialogue: 0,0:02:17.24,0:02:17.46,Legenda,,0,0,0,,Obrigada a quem vota,\Nacende uma vela e\N{\c&HE8A7D8&}planta{\c&HFFFFFF&}
+Dialogue: 0,0:02:17.46,0:02:17.60,Legenda,,0,0,0,,Obrigada a quem vota,\Nacende uma vela e\Nplanta {\c&HE8A7D8&}uma{\c&HFFFFFF&}
+Dialogue: 0,0:02:17.60,0:02:17.84,Legenda,,0,0,0,,Obrigada a quem vota,\Nacende uma vela e\Nplanta uma {\c&HE8A7D8&}flor{\c&HFFFFFF&}
+Dialogue: 0,0:02:17.84,0:02:18.06,Legenda,,0,0,0,,Obrigada a quem vota,\Nacende uma vela e\Nplanta uma flor {\c&HE8A7D8&}no{\c&HFFFFFF&}
+Dialogue: 0,0:02:18.06,0:02:18.80,Legenda,,0,0,0,,Obrigada a quem vota,\Nacende uma vela e\Nplanta uma flor no {\c&HE8A7D8&}campo.{\c&HFFFFFF&}
+Dialogue: 0,0:02:18.48,0:02:18.94,Legenda,,0,0,0,,{\c&HE8A7D8&}Obrigada{\c&HFFFFFF&}
+Dialogue: 0,0:02:18.94,0:02:19.40,Legenda,,0,0,0,,Obrigada {\c&HE8A7D8&}a{\c&HFFFFFF&}
+Dialogue: 0,0:02:19.40,0:02:19.56,Legenda,,0,0,0,,Obrigada a {\c&HE8A7D8&}quem{\c&HFFFFFF&}
+Dialogue: 0,0:02:19.56,0:02:19.96,Legenda,,0,0,0,,Obrigada a quem\N{\c&HE8A7D8&}aponta{\c&HFFFFFF&}
+Dialogue: 0,0:02:19.96,0:02:20.26,Legenda,,0,0,0,,Obrigada a quem\Naponta {\c&HE8A7D8&}um{\c&HFFFFFF&}
+Dialogue: 0,0:02:20.26,0:02:20.78,Legenda,,0,0,0,,Obrigada a quem\Naponta um {\c&HE8A7D8&}erro.{\c&HFFFFFF&}
+Dialogue: 0,0:02:20.78,0:02:21.02,Legenda,,0,0,0,,Obrigada a quem\Naponta um erro. {\c&HE8A7D8&}É{\c&HFFFFFF&}
+Dialogue: 0,0:02:21.02,0:02:21.28,Legenda,,0,0,0,,Obrigada a quem\Naponta um erro. É\N{\c&HE8A7D8&}assim{\c&HFFFFFF&}
+Dialogue: 0,0:02:21.28,0:02:21.44,Legenda,,0,0,0,,Obrigada a quem\Naponta um erro. É\Nassim {\c&HE8A7D8&}que{\c&HFFFFFF&}
+Dialogue: 0,0:02:21.44,0:02:21.56,Legenda,,0,0,0,,Obrigada a quem\Naponta um erro. É\Nassim que {\c&HE8A7D8&}ele{\c&HFFFFFF&}
+Dialogue: 0,0:02:21.56,0:02:22.90,Legenda,,0,0,0,,Obrigada a quem\Naponta um erro. É\Nassim que ele {\c&HE8A7D8&}melhora.{\c&HFFFFFF&}
+Dialogue: 0,0:02:22.58,0:02:22.66,Legenda,,0,0,0,,{\c&HE8A7D8&}E{\c&HFFFFFF&}
+Dialogue: 0,0:02:22.66,0:02:23.04,Legenda,,0,0,0,,E {\c&HE8A7D8&}obrigada{\c&HFFFFFF&}
+Dialogue: 0,0:02:23.04,0:02:23.36,Legenda,,0,0,0,,E obrigada {\c&HE8A7D8&}a{\c&HFFFFFF&}
+Dialogue: 0,0:02:23.36,0:02:24.08,Legenda,,0,0,0,,E obrigada a {\c&HE8A7D8&}ela.{\c&HFFFFFF&}
+Dialogue: 0,0:02:23.76,0:02:23.98,Legenda,,0,0,0,,{\c&HE8A7D8&}A{\c&HFFFFFF&}
+Dialogue: 0,0:02:23.98,0:02:24.10,Legenda,,0,0,0,,A {\c&HE8A7D8&}minha{\c&HFFFFFF&}
+Dialogue: 0,0:02:24.10,0:02:25.10,Legenda,,0,0,0,,A minha {\c&HE8A7D8&}garota,{\c&HFFFFFF&}
+Dialogue: 0,0:02:25.10,0:02:25.18,Legenda,,0,0,0,,A minha garota, {\c&HE8A7D8&}que{\c&HFFFFFF&}
+Dialogue: 0,0:02:25.18,0:02:25.46,Legenda,,0,0,0,,A minha garota, que\N{\c&HE8A7D8&}queria{\c&HFFFFFF&}
+Dialogue: 0,0:02:25.46,0:02:26.02,Legenda,,0,0,0,,A minha garota, que\Nqueria {\c&HE8A7D8&}aprender{\c&HFFFFFF&}
+Dialogue: 0,0:02:26.02,0:02:27.54,Legenda,,0,0,0,,A minha garota, que\Nqueria aprender {\c&HE8A7D8&}bruxaria.{\c&HFFFFFF&}
+Dialogue: 0,0:02:27.22,0:02:27.42,Legenda,,0,0,0,,{\c&HE8A7D8&}O{\c&HFFFFFF&}
+Dialogue: 0,0:02:27.42,0:02:27.62,Legenda,,0,0,0,,O {\c&HE8A7D8&}Urzal{\c&HFFFFFF&}
+Dialogue: 0,0:02:27.62,0:02:27.95,Legenda,,0,0,0,,O Urzal {\c&HE8A7D8&}nasceu{\c&HFFFFFF&}
+Dialogue: 0,0:02:27.95,0:02:28.28,Legenda,,0,0,0,,O Urzal nasceu {\c&HE8A7D8&}pra{\c&HFFFFFF&}
+Dialogue: 0,0:02:28.28,0:02:28.98,Legenda,,0,0,0,,O Urzal nasceu pra\N{\c&HE8A7D8&}ela,{\c&HFFFFFF&}
+Dialogue: 0,0:02:28.98,0:02:29.14,Legenda,,0,0,0,,O Urzal nasceu pra\Nela, {\c&HE8A7D8&}e{\c&HFFFFFF&}
+Dialogue: 0,0:02:29.14,0:02:29.20,Legenda,,0,0,0,,O Urzal nasceu pra\Nela, e {\c&HE8A7D8&}o{\c&HFFFFFF&}
+Dialogue: 0,0:02:29.20,0:02:29.44,Legenda,,0,0,0,,O Urzal nasceu pra\Nela, e o {\c&HE8A7D8&}nome{\c&HFFFFFF&}
+Dialogue: 0,0:02:29.44,0:02:30.12,Legenda,,0,0,0,,O Urzal nasceu pra\Nela, e o nome {\c&HE8A7D8&}científico{\c&HFFFFFF&}
+Dialogue: 0,0:02:30.12,0:02:30.48,Legenda,,0,0,0,,O Urzal nasceu pra\Nela, e o nome científico\N{\c&HE8A7D8&}da{\c&HFFFFFF&}
+Dialogue: 0,0:02:30.48,0:02:30.84,Legenda,,0,0,0,,O Urzal nasceu pra\Nela, e o nome científico\Nda {\c&HE8A7D8&}urze{\c&HFFFFFF&}
+Dialogue: 0,0:02:30.84,0:02:31.28,Legenda,,0,0,0,,O Urzal nasceu pra\Nela, e o nome científico\Nda urze {\c&HE8A7D8&}é{\c&HFFFFFF&}
+Dialogue: 0,0:02:31.28,0:02:32.52,Legenda,,0,0,0,,O Urzal nasceu pra\Nela, e o nome científico\Nda urze é {\c&HE8A7D8&}Érica.{\c&HFFFFFF&}
+Dialogue: 0,0:02:32.20,0:02:32.32,Legenda,,0,0,0,,{\c&HE8A7D8&}Eu{\c&HFFFFFF&}
+Dialogue: 0,0:02:32.32,0:02:32.64,Legenda,,0,0,0,,Eu {\c&HE8A7D8&}plantei{\c&HFFFFFF&}
+Dialogue: 0,0:02:32.64,0:02:32.88,Legenda,,0,0,0,,Eu plantei {\c&HE8A7D8&}um{\c&HFFFFFF&}
+Dialogue: 0,0:02:32.88,0:02:33.14,Legenda,,0,0,0,,Eu plantei um\N{\c&HE8A7D8&}campo{\c&HFFFFFF&}
+Dialogue: 0,0:02:33.14,0:02:33.42,Legenda,,0,0,0,,Eu plantei um\Ncampo {\c&HE8A7D8&}com{\c&HFFFFFF&}
+Dialogue: 0,0:02:33.42,0:02:33.46,Legenda,,0,0,0,,Eu plantei um\Ncampo com {\c&HE8A7D8&}o{\c&HFFFFFF&}
+Dialogue: 0,0:02:33.46,0:02:33.68,Legenda,,0,0,0,,Eu plantei um\Ncampo com o {\c&HE8A7D8&}nome{\c&HFFFFFF&}
+Dialogue: 0,0:02:33.68,0:02:34.84,Legenda,,0,0,0,,Eu plantei um\Ncampo com o nome {\c&HE8A7D8&}dela.{\c&HFFFFFF&}
+Dialogue: 0,0:02:34.52,0:02:34.76,Legenda,,0,0,0,,{\c&HE8A7D8&}Agora{\c&HFFFFFF&}
+Dialogue: 0,0:02:34.76,0:02:34.94,Legenda,,0,0,0,,Agora {\c&HE8A7D8&}tem{\c&HFFFFFF&}
+Dialogue: 0,0:02:34.94,0:02:35.20,Legenda,,0,0,0,,Agora tem {\c&HE8A7D8&}um{\c&HFFFFFF&}
+Dialogue: 0,0:02:35.20,0:02:35.46,Legenda,,0,0,0,,Agora tem um {\c&HE8A7D8&}monte{\c&HFFFFFF&}
+Dialogue: 0,0:02:35.46,0:02:35.70,Legenda,,0,0,0,,Agora tem um monte {\c&HE8A7D8&}de{\c&HFFFFFF&}
+Dialogue: 0,0:02:35.70,0:02:35.90,Legenda,,0,0,0,,Agora tem um monte de\N{\c&HE8A7D8&}gente{\c&HFFFFFF&}
+Dialogue: 0,0:02:35.90,0:02:36.36,Legenda,,0,0,0,,Agora tem um monte de\Ngente {\c&HE8A7D8&}plantando{\c&HFFFFFF&}
+Dialogue: 0,0:02:36.36,0:02:37.56,Legenda,,0,0,0,,Agora tem um monte de\Ngente plantando {\c&HE8A7D8&}comigo.{\c&HFFFFFF&}
+Dialogue: 0,0:02:37.24,0:02:37.42,Legenda,,0,0,0,,{\c&HE8A7D8&}Se{\c&HFFFFFF&}
+Dialogue: 0,0:02:37.42,0:02:37.62,Legenda,,0,0,0,,Se {\c&HE8A7D8&}você{\c&HFFFFFF&}
+Dialogue: 0,0:02:37.62,0:02:37.86,Legenda,,0,0,0,,Se você {\c&HE8A7D8&}chegou{\c&HFFFFFF&}
+Dialogue: 0,0:02:37.86,0:02:38.58,Legenda,,0,0,0,,Se você chegou\N{\c&HE8A7D8&}agora,{\c&HFFFFFF&}
+Dialogue: 0,0:02:38.58,0:02:39.14,Legenda,,0,0,0,,Se você chegou\Nagora, {\c&HE8A7D8&}seja{\c&HFFFFFF&}
+Dialogue: 0,0:02:39.14,0:02:40.02,Legenda,,0,0,0,,Se você chegou\Nagora, seja {\c&HE8A7D8&}bem-vinda.{\c&HFFFFFF&}
+Dialogue: 0,0:02:39.70,0:02:39.79,Legenda,,0,0,0,,{\c&HE8A7D8&}Pega{\c&HFFFFFF&}
+Dialogue: 0,0:02:39.79,0:02:39.88,Legenda,,0,0,0,,Pega {\c&HE8A7D8&}a{\c&HFFFFFF&}
+Dialogue: 0,0:02:39.88,0:02:40.12,Legenda,,0,0,0,,Pega a {\c&HE8A7D8&}sua{\c&HFFFFFF&}
+Dialogue: 0,0:02:40.12,0:02:40.98,Legenda,,0,0,0,,Pega a sua {\c&HE8A7D8&}flor.{\c&HFFFFFF&}
+Dialogue: 0,0:02:40.98,0:02:41.10,Legenda,,0,0,0,,Pega a sua flor. {\c&HE8A7D8&}O{\c&HFFFFFF&}
+Dialogue: 0,0:02:41.10,0:02:41.26,Legenda,,0,0,0,,Pega a sua flor. O\N{\c&HE8A7D8&}campo{\c&HFFFFFF&}
+Dialogue: 0,0:02:41.26,0:02:41.51,Legenda,,0,0,0,,Pega a sua flor. O\Ncampo {\c&HE8A7D8&}é{\c&HFFFFFF&}
+Dialogue: 0,0:02:41.51,0:02:41.76,Legenda,,0,0,0,,Pega a sua flor. O\Ncampo é {\c&HE8A7D8&}seu{\c&HFFFFFF&}
+Dialogue: 0,0:02:41.76,0:02:43.33,Legenda,,0,0,0,,Pega a sua flor. O\Ncampo é seu {\c&HE8A7D8&}também.{\c&HFFFFFF&}
+Dialogue: 0,0:02:43.01,0:02:43.33,Legenda,,0,0,0,,{\c&HE8A7D8&}Urzal.{\c&HFFFFFF&}
+Dialogue: 0,0:02:43.01,0:02:44.26,Legenda,,0,0,0,,{\c&HE8A7D8&}Floresce{\c&HFFFFFF&}
+Dialogue: 0,0:02:44.26,0:02:44.50,Legenda,,0,0,0,,Floresce {\c&HE8A7D8&}onde{\c&HFFFFFF&}
+Dialogue: 0,0:02:44.50,0:02:45.06,Legenda,,0,0,0,,Floresce onde\N{\c&HE8A7D8&}quase{\c&HFFFFFF&}
+Dialogue: 0,0:02:45.06,0:02:45.56,Legenda,,0,0,0,,Floresce onde\Nquase {\c&HE8A7D8&}nada{\c&HFFFFFF&}
+Dialogue: 0,0:02:45.56,0:02:46.84,Legenda,,0,0,0,,Floresce onde\Nquase nada {\c&HE8A7D8&}cresce.{\c&HFFFFFF&}

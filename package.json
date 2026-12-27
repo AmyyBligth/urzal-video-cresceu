@@ -1,0 +1,24 @@
+{
+  "name": "urzal-cresceu-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "O Urzal cresceu — vertical TikTok motion film (Remotion)",
+  "scripts": {
+    "studio": "remotion studio",
+    "compositions": "remotion compositions",
+    "render": "remotion render UrzalCresceu saida/picture.mp4 --concurrency=1"
+  },
+  "dependencies": {
+    "@remotion/captions": "4.0.550",
+    "@remotion/cli": "^4.0.550",
+    "@remotion/media": "4.0.550",
+    "mediabunny": "^1.66.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
+  }
+}

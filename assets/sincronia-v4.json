@@ -1,0 +1,2637 @@
+{
+ "audio": "narracao-urzal-cresceu-v4.mp3",
+ "duracao_total_s": 149.81,
+ "total_frases": 46,
+ "total_palavras": 452,
+ "metodo": "faster-whisper tiny (timestamps por palavra) + alinhamento ao roteiro por SequenceMatcher; palavras sem correspondencia tiveram o tempo interpolado entre vizinhas confirmadas",
+ "frases": [
+  {
+   "indice": 1,
+   "texto": "Faz dois dias, o Urzal era um presente pra uma pessoa só.",
+   "inicio": 0.0,
+   "fim": 3.6,
+   "palavras": [
+    {
+     "texto": "Faz",
+     "inicio": 0.0,
+     "fim": 0.26
+    },
+    {
+     "texto": "dois",
+     "inicio": 0.26,
+     "fim": 0.62
+    },
+    {
+     "texto": "dias,",
+     "inicio": 0.62,
+     "fim": 1.06
+    },
+    {
+     "texto": "o",
+     "inicio": 1.34,
+     "fim": 1.48
+    },
+    {
+     "texto": "Urzal",
+     "inicio": 1.53,
+     "fim": 1.78
+    },
+    {
+     "texto": "era",
+     "inicio": 1.72,
+     "fim": 2.04
+    },
+    {
+     "texto": "um",
+     "inicio": 2.04,
+     "fim": 2.12
+    },
+    {
+     "texto": "presente",
+     "inicio": 2.12,
+     "fim": 2.48
+    },
+    {
+     "texto": "pra",
+     "inicio": 2.48,
+     "fim": 2.7
+    },
+    {
+     "texto": "uma",
+     "inicio": 2.7,
+     "fim": 2.82
+    },
+    {
+     "texto": "pessoa",
+     "inicio": 2.82,
+     "fim": 3.08
+    },
+    {
+     "texto": "só.",
+     "inicio": 3.08,
+     "fim": 3.6
+    }
+   ]
+  },
+  {
+   "indice": 2,
+   "texto": "Hoje, ele virou um campo onde muita gente planta junto.",
+   "inicio": 3.88,
+   "fim": 7.38,
+   "palavras": [
+    {
+     "texto": "Hoje,",
+     "inicio": 3.88,
+     "fim": 4.3
+    },
+    {
+     "texto": "ele",
+     "inicio": 4.42,
+     "fim": 4.66
+    },
+    {
+     "texto": "virou",
+     "inicio": 4.66,
+     "fim": 4.9
+    },
+    {
+     "texto": "um",
+     "inicio": 4.9,
+     "fim": 5.28
+    },
+    {
+     "texto": "campo",
+     "inicio": 5.28,
+     "fim": 5.44
+    },
+    {
+     "texto": "onde",
+     "inicio": 5.44,
+     "fim": 5.82
+    },
+    {
+     "texto": "muita",
+     "inicio": 5.82,
+     "fim": 6.34
+    },
+    {
+     "texto": "gente",
+     "inicio": 6.34,
+     "fim": 6.66
+    },
+    {
+     "texto": "planta",
+     "inicio": 6.66,
+     "fim": 7.02
+    },
+    {
+     "texto": "junto.",
+     "inicio": 7.02,
+     "fim": 7.38
+    }
+   ]
+  },
+  {
+   "indice": 3,
+   "texto": "Uma moça que eu nunca vi na vida comentou que ele é o melhor site de aprendizado que ela já viu.",
+   "inicio": 7.8,
+   "fim": 12.7,
+   "palavras": [
+    {
+     "texto": "Uma",
+     "inicio": 7.8,
+     "fim": 7.94
+    },
+    {
+     "texto": "moça",
+     "inicio": 7.94,
+     "fim": 8.18
+    },
+    {
+     "texto": "que",
+     "inicio": 8.18,
+     "fim": 8.36
+    },
+    {
+     "texto": "eu",
+     "inicio": 8.36,
+     "fim": 8.52
+    },
+    {
+     "texto": "nunca",
+     "inicio": 8.52,
+     "fim": 8.78
+    },
+    {
+     "texto": "vi",
+     "inicio": 8.78,
+     "fim": 8.94
+    },
+    {
+     "texto": "na",
+     "inicio": 8.94,
+     "fim": 9.1
+    },
+    {
+     "texto": "vida",
+     "inicio": 9.1,
+     "fim": 9.58
+    },
+    {
+     "texto": "comentou",
+     "inicio": 9.7,
+     "fim": 10.02
+    },
+    {
+     "texto": "que",
+     "inicio": 10.02,
+     "fim": 10.18
+    },
+    {
+     "texto": "ele",
+     "inicio": 10.18,
+     "fim": 10.3
+    },
+    {
+     "texto": "é",
+     "inicio": 10.3,
+     "fim": 10.44
+    },
+    {
+     "texto": "o",
+     "inicio": 10.44,
+     "fim": 10.52
+    },
+    {
+     "texto": "melhor",
+     "inicio": 10.52,
+     "fim": 11.0
+    },
+    {
+     "texto": "site",
+     "inicio": 11.0,
+     "fim": 11.36
+    },
+    {
+     "texto": "de",
+     "inicio": 11.36,
+     "fim": 11.52
+    },
+    {
+     "texto": "aprendizado",
+     "inicio": 11.52,
+     "fim": 12.02
+    },
+    {
+     "texto": "que",
+     "inicio": 12.02,
+     "fim": 12.2
+    },
+    {
+     "texto": "ela",
+     "inicio": 12.2,
+     "fim": 12.32
+    },
+    {
+     "texto": "já",
+     "inicio": 12.32,
+     "fim": 12.48
+    },
+    {
+     "texto": "viu.",
+     "inicio": 12.48,
+     "fim": 12.7
+    }
+   ]
+  },
+  {
+   "indice": 4,
+   "texto": "Eu quase chorei.",
+   "inicio": 13.08,
+   "fim": 14.1,
+   "palavras": [
+    {
+     "texto": "Eu",
+     "inicio": 13.08,
+     "fim": 13.1
+    },
+    {
+     "texto": "quase",
+     "inicio": 13.1,
+     "fim": 13.4
+    },
+    {
+     "texto": "chorei.",
+     "inicio": 13.4,
+     "fim": 14.1
+    }
+   ]
+  },
+  {
+   "indice": 5,
+   "texto": "E tem gente aprendendo tarô por ele, um pouquinho por dia.",
+   "inicio": 14.36,
+   "fim": 17.38,
+   "palavras": [
+    {
+     "texto": "E",
+     "inicio": 14.36,
+     "fim": 14.44
+    },
+    {
+     "texto": "tem",
+     "inicio": 14.44,
+     "fim": 14.56
+    },
+    {
+     "texto": "gente",
+     "inicio": 14.56,
+     "fim": 14.78
+    },
+    {
+     "texto": "aprendendo",
+     "inicio": 14.78,
+     "fim": 15.2
+    },
+    {
+     "texto": "tarô",
+     "inicio": 15.2,
+     "fim": 15.62
+    },
+    {
+     "texto": "por",
+     "inicio": 15.62,
+     "fim": 15.84
+    },
+    {
+     "texto": "ele,",
+     "inicio": 15.84,
+     "fim": 16.22
+    },
+    {
+     "texto": "um",
+     "inicio": 16.38,
+     "fim": 16.44
+    },
+    {
+     "texto": "pouquinho",
+     "inicio": 16.44,
+     "fim": 16.7
+    },
+    {
+     "texto": "por",
+     "inicio": 16.7,
+     "fim": 16.94
+    },
+    {
+     "texto": "dia.",
+     "inicio": 16.94,
+     "fim": 17.38
+    }
+   ]
+  },
+  {
+   "indice": 6,
+   "texto": "E o campo não para de crescer.",
+   "inicio": 17.68,
+   "fim": 19.24,
+   "palavras": [
+    {
+     "texto": "E",
+     "inicio": 17.68,
+     "fim": 17.82
+    },
+    {
+     "texto": "o",
+     "inicio": 17.82,
+     "fim": 17.92
+    },
+    {
+     "texto": "campo",
+     "inicio": 17.92,
+     "fim": 18.1
+    },
+    {
+     "texto": "não",
+     "inicio": 18.1,
+     "fim": 18.32
+    },
+    {
+     "texto": "para",
+     "inicio": 18.32,
+     "fim": 18.74
+    },
+    {
+     "texto": "de",
+     "inicio": 18.74,
+     "fim": 18.84
+    },
+    {
+     "texto": "crescer.",
+     "inicio": 18.84,
+     "fim": 19.24
+    }
+   ]
+  },
+  {
+   "indice": 7,
+   "texto": "Já são noventa e cinco flores plantadas.",
+   "inicio": 19.38,
+   "fim": 21.56,
+   "palavras": [
+    {
+     "texto": "Já",
+     "inicio": 19.38,
+     "fim": 19.54
+    },
+    {
+     "texto": "são",
+     "inicio": 19.54,
+     "fim": 19.76
+    },
+    {
+     "texto": "noventa",
+     "inicio": 20.0,
+     "fim": 20.25
+    },
+    {
+     "texto": "e",
+     "inicio": 20.0,
+     "fim": 20.25
+    },
+    {
+     "texto": "cinco",
+     "inicio": 20.0,
+     "fim": 20.25
+    },
+    {
+     "texto": "flores",
+     "inicio": 20.46,
+     "fim": 20.92
+    },
+    {
+     "texto": "plantadas.",
+     "inicio": 20.92,
+     "fim": 21.56
+    }
+   ]
+  },
+  {
+   "indice": 8,
+   "texto": "E hoje, sete velas foram acesas.",
+   "inicio": 21.56,
+   "fim": 24.48,
+   "palavras": [
+    {
+     "texto": "E",
+     "inicio": 21.56,
+     "fim": 22.08
+    },
+    {
+     "texto": "hoje,",
+     "inicio": 22.08,
+     "fim": 22.36
+    },
+    {
+     "texto": "sete",
+     "inicio": 22.51,
+     "fim": 22.76
+    },
+    {
+     "texto": "velas",
+     "inicio": 22.94,
+     "fim": 23.36
+    },
+    {
+     "texto": "foram",
+     "inicio": 23.36,
+     "fim": 23.54
+    },
+    {
+     "texto": "acesas.",
+     "inicio": 23.54,
+     "fim": 24.48
+    }
+   ]
+  },
+  {
+   "indice": 9,
+   "texto": "Quer ver o que chegou de novo?",
+   "inicio": 24.6,
+   "fim": 25.62,
+   "palavras": [
+    {
+     "texto": "Quer",
+     "inicio": 24.6,
+     "fim": 24.74
+    },
+    {
+     "texto": "ver",
+     "inicio": 24.74,
+     "fim": 24.84
+    },
+    {
+     "texto": "o",
+     "inicio": 24.84,
+     "fim": 24.9
+    },
+    {
+     "texto": "que",
+     "inicio": 24.9,
+     "fim": 25.0
+    },
+    {
+     "texto": "chegou",
+     "inicio": 25.0,
+     "fim": 25.18
+    },
+    {
+     "texto": "de",
+     "inicio": 25.18,
+     "fim": 25.36
+    },
+    {
+     "texto": "novo?",
+     "inicio": 25.36,
+     "fim": 25.62
+    }
+   ]
+  },
+  {
+   "indice": 10,
+   "texto": "O Livro das Ervas abriu.",
+   "inicio": 25.62,
+   "fim": 27.7,
+   "palavras": [
+    {
+     "texto": "O",
+     "inicio": 25.62,
+     "fim": 26.2
+    },
+    {
+     "texto": "Livro",
+     "inicio": 26.2,
+     "fim": 26.44
+    },
+    {
+     "texto": "das",
+     "inicio": 26.44,
+     "fim": 26.7
+    },
+    {
+     "texto": "Ervas",
+     "inicio": 26.7,
+     "fim": 26.98
+    },
+    {
+     "texto": "abriu.",
+     "inicio": 26.98,
+     "fim": 27.7
+    }
+   ]
+  },
+  {
+   "indice": 11,
+   "texto": "Cinquenta e seis plantas, cada uma com o seu desenho, a sua página e o seu treino.",
+   "inicio": 27.7,
+   "fim": 32.5,
+   "palavras": [
+    {
+     "texto": "Cinquenta",
+     "inicio": 27.7,
+     "fim": 27.95
+    },
+    {
+     "texto": "e",
+     "inicio": 27.7,
+     "fim": 27.95
+    },
+    {
+     "texto": "seis",
+     "inicio": 27.7,
+     "fim": 27.95
+    },
+    {
+     "texto": "plantas,",
+     "inicio": 28.42,
+     "fim": 29.2
+    },
+    {
+     "texto": "cada",
+     "inicio": 29.2,
+     "fim": 29.6
+    },
+    {
+     "texto": "uma",
+     "inicio": 29.6,
+     "fim": 29.82
+    },
+    {
+     "texto": "com",
+     "inicio": 29.82,
+     "fim": 30.04
+    },
+    {
+     "texto": "o",
+     "inicio": 29.93,
+     "fim": 30.18
+    },
+    {
+     "texto": "seu",
+     "inicio": 30.04,
+     "fim": 30.18
+    },
+    {
+     "texto": "desenho,",
+     "inicio": 30.18,
+     "fim": 30.8
+    },
+    {
+     "texto": "a",
+     "inicio": 30.96,
+     "fim": 31.0
+    },
+    {
+     "texto": "sua",
+     "inicio": 31.0,
+     "fim": 31.16
+    },
+    {
+     "texto": "página",
+     "inicio": 31.16,
+     "fim": 31.62
+    },
+    {
+     "texto": "e",
+     "inicio": 31.62,
+     "fim": 31.86
+    },
+    {
+     "texto": "o",
+     "inicio": 31.86,
+     "fim": 32.0
+    },
+    {
+     "texto": "seu",
+     "inicio": 32.0,
+     "fim": 32.04
+    },
+    {
+     "texto": "treino.",
+     "inicio": 32.04,
+     "fim": 32.5
+    }
+   ]
+  },
+  {
+   "indice": 12,
+   "texto": "O Livro das Pedras também.",
+   "inicio": 33.04,
+   "fim": 34.34,
+   "palavras": [
+    {
+     "texto": "O",
+     "inicio": 33.04,
+     "fim": 33.14
+    },
+    {
+     "texto": "Livro",
+     "inicio": 33.04,
+     "fim": 33.18
+    },
+    {
+     "texto": "das",
+     "inicio": 33.18,
+     "fim": 33.46
+    },
+    {
+     "texto": "Pedras",
+     "inicio": 33.46,
+     "fim": 33.84
+    },
+    {
+     "texto": "também.",
+     "inicio": 33.84,
+     "fim": 34.34
+    }
+   ]
+  },
+  {
+   "indice": 13,
+   "texto": "Cinquenta cristais, página por página, pra estudar no seu ritmo.",
+   "inicio": 34.46,
+   "fim": 38.1,
+   "palavras": [
+    {
+     "texto": "Cinquenta",
+     "inicio": 34.46,
+     "fim": 34.71
+    },
+    {
+     "texto": "cristais,",
+     "inicio": 35.08,
+     "fim": 35.76
+    },
+    {
+     "texto": "página",
+     "inicio": 36.0,
+     "fim": 36.18
+    },
+    {
+     "texto": "por",
+     "inicio": 36.18,
+     "fim": 36.48
+    },
+    {
+     "texto": "página,",
+     "inicio": 36.48,
+     "fim": 36.82
+    },
+    {
+     "texto": "pra",
+     "inicio": 36.82,
+     "fim": 37.12
+    },
+    {
+     "texto": "estudar",
+     "inicio": 37.12,
+     "fim": 37.36
+    },
+    {
+     "texto": "no",
+     "inicio": 37.36,
+     "fim": 37.52
+    },
+    {
+     "texto": "seu",
+     "inicio": 37.52,
+     "fim": 37.66
+    },
+    {
+     "texto": "ritmo.",
+     "inicio": 37.66,
+     "fim": 38.1
+    }
+   ]
+  },
+  {
+   "indice": 14,
+   "texto": "E o baralho cigano?",
+   "inicio": 38.6,
+   "fim": 39.54,
+   "palavras": [
+    {
+     "texto": "E",
+     "inicio": 38.6,
+     "fim": 38.68
+    },
+    {
+     "texto": "o",
+     "inicio": 38.68,
+     "fim": 38.78
+    },
+    {
+     "texto": "baralho",
+     "inicio": 38.78,
+     "fim": 39.02
+    },
+    {
+     "texto": "cigano?",
+     "inicio": 39.29,
+     "fim": 39.54
+    }
+   ]
+  },
+  {
+   "indice": 15,
+   "texto": "Ele nasceu de uma votação de vocês.",
+   "inicio": 39.8,
+   "fim": 41.88,
+   "palavras": [
+    {
+     "texto": "Ele",
+     "inicio": 39.8,
+     "fim": 40.02
+    },
+    {
+     "texto": "nasceu",
+     "inicio": 40.02,
+     "fim": 40.3
+    },
+    {
+     "texto": "de",
+     "inicio": 40.3,
+     "fim": 40.54
+    },
+    {
+     "texto": "uma",
+     "inicio": 40.54,
+     "fim": 40.68
+    },
+    {
+     "texto": "votação",
+     "inicio": 40.68,
+     "fim": 41.26
+    },
+    {
+     "texto": "de",
+     "inicio": 41.26,
+     "fim": 41.42
+    },
+    {
+     "texto": "vocês.",
+     "inicio": 41.42,
+     "fim": 41.88
+    }
+   ]
+  },
+  {
+   "indice": 16,
+   "texto": "Vocês pediram, votaram, e agora ele está no ar: trinta e seis cartas, tiragem e treino.",
+   "inicio": 42.16,
+   "fim": 47.5,
+   "palavras": [
+    {
+     "texto": "Vocês",
+     "inicio": 42.16,
+     "fim": 42.38
+    },
+    {
+     "texto": "pediram,",
+     "inicio": 42.38,
+     "fim": 42.96
+    },
+    {
+     "texto": "votaram,",
+     "inicio": 43.04,
+     "fim": 43.68
+    },
+    {
+     "texto": "e",
+     "inicio": 43.86,
+     "fim": 43.98
+    },
+    {
+     "texto": "agora",
+     "inicio": 43.98,
+     "fim": 44.18
+    },
+    {
+     "texto": "ele",
+     "inicio": 44.18,
+     "fim": 44.36
+    },
+    {
+     "texto": "está",
+     "inicio": 44.32,
+     "fim": 44.57
+    },
+    {
+     "texto": "no",
+     "inicio": 44.46,
+     "fim": 44.64
+    },
+    {
+     "texto": "ar:",
+     "inicio": 44.64,
+     "fim": 44.92
+    },
+    {
+     "texto": "trinta",
+     "inicio": 45.06,
+     "fim": 45.31
+    },
+    {
+     "texto": "e",
+     "inicio": 45.06,
+     "fim": 45.31
+    },
+    {
+     "texto": "seis",
+     "inicio": 45.06,
+     "fim": 45.31
+    },
+    {
+     "texto": "cartas,",
+     "inicio": 45.48,
+     "fim": 46.38
+    },
+    {
+     "texto": "tiragem",
+     "inicio": 46.62,
+     "fim": 47.0
+    },
+    {
+     "texto": "e",
+     "inicio": 47.0,
+     "fim": 47.28
+    },
+    {
+     "texto": "treino.",
+     "inicio": 47.28,
+     "fim": 47.5
+    }
+   ]
+  },
+  {
+   "indice": 17,
+   "texto": "A Roda é o nosso campo comum.",
+   "inicio": 47.92,
+   "fim": 49.66,
+   "palavras": [
+    {
+     "texto": "A",
+     "inicio": 47.92,
+     "fim": 48.16
+    },
+    {
+     "texto": "Roda",
+     "inicio": 48.16,
+     "fim": 48.5
+    },
+    {
+     "texto": "é",
+     "inicio": 48.5,
+     "fim": 48.76
+    },
+    {
+     "texto": "o",
+     "inicio": 48.76,
+     "fim": 48.88
+    },
+    {
+     "texto": "nosso",
+     "inicio": 48.88,
+     "fim": 49.0
+    },
+    {
+     "texto": "campo",
+     "inicio": 49.0,
+     "fim": 49.18
+    },
+    {
+     "texto": "comum.",
+     "inicio": 49.18,
+     "fim": 49.66
+    }
+   ]
+  },
+  {
+   "indice": 18,
+   "texto": "É lá que a gente acende vela, vota no próximo passo e vê o campo florescer.",
+   "inicio": 50.1,
+   "fim": 54.37,
+   "palavras": [
+    {
+     "texto": "É",
+     "inicio": 50.1,
+     "fim": 50.2
+    },
+    {
+     "texto": "lá",
+     "inicio": 50.2,
+     "fim": 50.32
+    },
+    {
+     "texto": "que",
+     "inicio": 50.32,
+     "fim": 50.46
+    },
+    {
+     "texto": "a",
+     "inicio": 50.46,
+     "fim": 50.66
+    },
+    {
+     "texto": "gente",
+     "inicio": 50.66,
+     "fim": 50.84
+    },
+    {
+     "texto": "acende",
+     "inicio": 50.84,
+     "fim": 51.16
+    },
+    {
+     "texto": "vela,",
+     "inicio": 51.16,
+     "fim": 51.9
+    },
+    {
+     "texto": "vota",
+     "inicio": 52.2,
+     "fim": 52.3
+    },
+    {
+     "texto": "no",
+     "inicio": 52.3,
+     "fim": 52.48
+    },
+    {
+     "texto": "próximo",
+     "inicio": 52.48,
+     "fim": 52.76
+    },
+    {
+     "texto": "passo",
+     "inicio": 52.76,
+     "fim": 53.24
+    },
+    {
+     "texto": "e",
+     "inicio": 53.24,
+     "fim": 53.48
+    },
+    {
+     "texto": "vê",
+     "inicio": 53.48,
+     "fim": 53.64
+    },
+    {
+     "texto": "o",
+     "inicio": 53.64,
+     "fim": 53.78
+    },
+    {
+     "texto": "campo",
+     "inicio": 53.78,
+     "fim": 53.92
+    },
+    {
+     "texto": "florescer.",
+     "inicio": 54.12,
+     "fim": 54.37
+    }
+   ]
+  },
+  {
+   "indice": 19,
+   "texto": "Tem lição nova, a visita à benzedeira.",
+   "inicio": 54.46,
+   "fim": 57.78,
+   "palavras": [
+    {
+     "texto": "Tem",
+     "inicio": 54.46,
+     "fim": 55.2
+    },
+    {
+     "texto": "lição",
+     "inicio": 55.2,
+     "fim": 55.64
+    },
+    {
+     "texto": "nova,",
+     "inicio": 55.64,
+     "fim": 56.16
+    },
+    {
+     "texto": "a",
+     "inicio": 56.56,
+     "fim": 56.66
+    },
+    {
+     "texto": "visita",
+     "inicio": 56.56,
+     "fim": 56.8
+    },
+    {
+     "texto": "à",
+     "inicio": 56.8,
+     "fim": 57.18
+    },
+    {
+     "texto": "benzedeira.",
+     "inicio": 57.18,
+     "fim": 57.78
+    }
+   ]
+  },
+  {
+   "indice": 20,
+   "texto": "Tem a Roda do Ano pra acompanhar a lua, encantamento pra sortear e um cantinho pra anotar as suas leituras.",
+   "inicio": 57.96,
+   "fim": 64.5,
+   "palavras": [
+    {
+     "texto": "Tem",
+     "inicio": 57.96,
+     "fim": 58.06
+    },
+    {
+     "texto": "a",
+     "inicio": 58.06,
+     "fim": 58.26
+    },
+    {
+     "texto": "Roda",
+     "inicio": 58.26,
+     "fim": 58.42
+    },
+    {
+     "texto": "do",
+     "inicio": 58.42,
+     "fim": 58.7
+    },
+    {
+     "texto": "Ano",
+     "inicio": 58.7,
+     "fim": 58.96
+    },
+    {
+     "texto": "pra",
+     "inicio": 58.96,
+     "fim": 59.2
+    },
+    {
+     "texto": "acompanhar",
+     "inicio": 59.2,
+     "fim": 59.58
+    },
+    {
+     "texto": "a",
+     "inicio": 59.58,
+     "fim": 60.04
+    },
+    {
+     "texto": "lua,",
+     "inicio": 60.04,
+     "fim": 60.36
+    },
+    {
+     "texto": "encantamento",
+     "inicio": 60.78,
+     "fim": 61.26
+    },
+    {
+     "texto": "pra",
+     "inicio": 61.26,
+     "fim": 61.5
+    },
+    {
+     "texto": "sortear",
+     "inicio": 61.5,
+     "fim": 62.18
+    },
+    {
+     "texto": "e",
+     "inicio": 62.42,
+     "fim": 62.54
+    },
+    {
+     "texto": "um",
+     "inicio": 62.54,
+     "fim": 62.64
+    },
+    {
+     "texto": "cantinho",
+     "inicio": 62.64,
+     "fim": 63.04
+    },
+    {
+     "texto": "pra",
+     "inicio": 63.04,
+     "fim": 63.44
+    },
+    {
+     "texto": "anotar",
+     "inicio": 63.44,
+     "fim": 63.78
+    },
+    {
+     "texto": "as",
+     "inicio": 63.78,
+     "fim": 63.9
+    },
+    {
+     "texto": "suas",
+     "inicio": 63.9,
+     "fim": 63.98
+    },
+    {
+     "texto": "leituras.",
+     "inicio": 63.98,
+     "fim": 64.5
+    }
+   ]
+  },
+  {
+   "indice": 21,
+   "texto": "Tem dicas minhas e da Erica espalhadas pelas lições.",
+   "inicio": 65.08,
+   "fim": 68.04,
+   "palavras": [
+    {
+     "texto": "Tem",
+     "inicio": 65.08,
+     "fim": 65.18
+    },
+    {
+     "texto": "dicas",
+     "inicio": 65.08,
+     "fim": 65.4
+    },
+    {
+     "texto": "minhas",
+     "inicio": 65.4,
+     "fim": 65.86
+    },
+    {
+     "texto": "e",
+     "inicio": 65.86,
+     "fim": 66.04
+    },
+    {
+     "texto": "da",
+     "inicio": 66.17,
+     "fim": 66.42
+    },
+    {
+     "texto": "Erica",
+     "inicio": 66.17,
+     "fim": 66.42
+    },
+    {
+     "texto": "espalhadas",
+     "inicio": 66.48,
+     "fim": 67.16
+    },
+    {
+     "texto": "pelas",
+     "inicio": 67.16,
+     "fim": 67.5
+    },
+    {
+     "texto": "lições.",
+     "inicio": 67.5,
+     "fim": 68.04
+    }
+   ]
+  },
+  {
+   "indice": 22,
+   "texto": "Tem a página que conta por que o Urzal existe.",
+   "inicio": 68.48,
+   "fim": 71.04,
+   "palavras": [
+    {
+     "texto": "Tem",
+     "inicio": 68.48,
+     "fim": 68.58
+    },
+    {
+     "texto": "a",
+     "inicio": 68.58,
+     "fim": 68.72
+    },
+    {
+     "texto": "página",
+     "inicio": 68.72,
+     "fim": 69.0
+    },
+    {
+     "texto": "que",
+     "inicio": 69.0,
+     "fim": 69.42
+    },
+    {
+     "texto": "conta",
+     "inicio": 69.42,
+     "fim": 69.66
+    },
+    {
+     "texto": "por",
+     "inicio": 69.66,
+     "fim": 69.96
+    },
+    {
+     "texto": "que",
+     "inicio": 69.96,
+     "fim": 70.16
+    },
+    {
+     "texto": "o",
+     "inicio": 70.16,
+     "fim": 70.28
+    },
+    {
+     "texto": "Urzal",
+     "inicio": 70.42,
+     "fim": 70.67
+    },
+    {
+     "texto": "existe.",
+     "inicio": 70.68,
+     "fim": 71.04
+    }
+   ]
+  },
+  {
+   "indice": 23,
+   "texto": "E a Giesta ganhou um ícone novo, no site e no celular.",
+   "inicio": 71.5,
+   "fim": 74.76,
+   "palavras": [
+    {
+     "texto": "E",
+     "inicio": 71.5,
+     "fim": 71.8
+    },
+    {
+     "texto": "a",
+     "inicio": 71.8,
+     "fim": 71.88
+    },
+    {
+     "texto": "Giesta",
+     "inicio": 72.07,
+     "fim": 72.32
+    },
+    {
+     "texto": "ganhou",
+     "inicio": 72.34,
+     "fim": 72.58
+    },
+    {
+     "texto": "um",
+     "inicio": 72.58,
+     "fim": 72.72
+    },
+    {
+     "texto": "ícone",
+     "inicio": 72.72,
+     "fim": 72.94
+    },
+    {
+     "texto": "novo,",
+     "inicio": 72.94,
+     "fim": 73.32
+    },
+    {
+     "texto": "no",
+     "inicio": 73.32,
+     "fim": 73.7
+    },
+    {
+     "texto": "site",
+     "inicio": 73.7,
+     "fim": 74.02
+    },
+    {
+     "texto": "e",
+     "inicio": 74.02,
+     "fim": 74.28
+    },
+    {
+     "texto": "no",
+     "inicio": 74.28,
+     "fim": 74.4
+    },
+    {
+     "texto": "celular.",
+     "inicio": 74.4,
+     "fim": 74.76
+    }
+   ]
+  },
+  {
+   "indice": 24,
+   "texto": "E tem uma coisa que me deixa boba.",
+   "inicio": 75.18,
+   "fim": 76.9,
+   "palavras": [
+    {
+     "texto": "E",
+     "inicio": 75.18,
+     "fim": 75.38
+    },
+    {
+     "texto": "tem",
+     "inicio": 75.38,
+     "fim": 75.48
+    },
+    {
+     "texto": "uma",
+     "inicio": 75.48,
+     "fim": 75.74
+    },
+    {
+     "texto": "coisa",
+     "inicio": 75.74,
+     "fim": 75.88
+    },
+    {
+     "texto": "que",
+     "inicio": 75.88,
+     "fim": 76.1
+    },
+    {
+     "texto": "me",
+     "inicio": 76.1,
+     "fim": 76.2
+    },
+    {
+     "texto": "deixa",
+     "inicio": 76.2,
+     "fim": 76.38
+    },
+    {
+     "texto": "boba.",
+     "inicio": 76.74,
+     "fim": 76.9
+    }
+   ]
+  },
+  {
+   "indice": 25,
+   "texto": "O Urzal ganhou um Mural de Agradecimentos.",
+   "inicio": 77.46,
+   "fim": 79.7,
+   "palavras": [
+    {
+     "texto": "O",
+     "inicio": 77.46,
+     "fim": 77.56
+    },
+    {
+     "texto": "Urzal",
+     "inicio": 77.6,
+     "fim": 77.85
+    },
+    {
+     "texto": "ganhou",
+     "inicio": 77.74,
+     "fim": 78.22
+    },
+    {
+     "texto": "um",
+     "inicio": 78.22,
+     "fim": 78.58
+    },
+    {
+     "texto": "Mural",
+     "inicio": 78.58,
+     "fim": 78.76
+    },
+    {
+     "texto": "de",
+     "inicio": 78.76,
+     "fim": 78.94
+    },
+    {
+     "texto": "Agradecimentos.",
+     "inicio": 78.94,
+     "fim": 79.7
+    }
+   ]
+  },
+  {
+   "indice": 26,
+   "texto": "É onde mora o nome de quem ajuda ele a crescer.",
+   "inicio": 80.1,
+   "fim": 82.56,
+   "palavras": [
+    {
+     "texto": "É",
+     "inicio": 80.1,
+     "fim": 80.16
+    },
+    {
+     "texto": "onde",
+     "inicio": 80.16,
+     "fim": 80.36
+    },
+    {
+     "texto": "mora",
+     "inicio": 80.36,
+     "fim": 80.74
+    },
+    {
+     "texto": "o",
+     "inicio": 80.74,
+     "fim": 80.94
+    },
+    {
+     "texto": "nome",
+     "inicio": 80.94,
+     "fim": 81.24
+    },
+    {
+     "texto": "de",
+     "inicio": 81.24,
+     "fim": 81.44
+    },
+    {
+     "texto": "quem",
+     "inicio": 81.44,
+     "fim": 81.56
+    },
+    {
+     "texto": "ajuda",
+     "inicio": 81.56,
+     "fim": 81.9
+    },
+    {
+     "texto": "ele",
+     "inicio": 81.9,
+     "fim": 82.14
+    },
+    {
+     "texto": "a",
+     "inicio": 82.14,
+     "fim": 82.22
+    },
+    {
+     "texto": "crescer.",
+     "inicio": 82.22,
+     "fim": 82.56
+    }
+   ]
+  },
+  {
+   "indice": 27,
+   "texto": "A Memi contou como a mãe dela defuma a casa com arruda e guiné.",
+   "inicio": 82.56,
+   "fim": 87.77,
+   "palavras": [
+    {
+     "texto": "A",
+     "inicio": 82.56,
+     "fim": 83.16
+    },
+    {
+     "texto": "Memi",
+     "inicio": 83.03,
+     "fim": 83.28
+    },
+    {
+     "texto": "contou",
+     "inicio": 83.5,
+     "fim": 84.0
+    },
+    {
+     "texto": "como",
+     "inicio": 84.0,
+     "fim": 84.28
+    },
+    {
+     "texto": "a",
+     "inicio": 84.28,
+     "fim": 84.56
+    },
+    {
+     "texto": "mãe",
+     "inicio": 84.56,
+     "fim": 84.66
+    },
+    {
+     "texto": "dela",
+     "inicio": 84.56,
+     "fim": 84.92
+    },
+    {
+     "texto": "defuma",
+     "inicio": 84.92,
+     "fim": 85.48
+    },
+    {
+     "texto": "a",
+     "inicio": 85.48,
+     "fim": 85.88
+    },
+    {
+     "texto": "casa",
+     "inicio": 85.88,
+     "fim": 85.9
+    },
+    {
+     "texto": "com",
+     "inicio": 85.9,
+     "fim": 86.14
+    },
+    {
+     "texto": "arruda",
+     "inicio": 86.38,
+     "fim": 86.63
+    },
+    {
+     "texto": "e",
+     "inicio": 86.86,
+     "fim": 86.96
+    },
+    {
+     "texto": "guiné.",
+     "inicio": 87.52,
+     "fim": 87.77
+    }
+   ]
+  },
+  {
+   "indice": 28,
+   "texto": "A Kitty contou das espadas-de-são-jorge na porta de casa.",
+   "inicio": 87.52,
+   "fim": 90.96,
+   "palavras": [
+    {
+     "texto": "A",
+     "inicio": 87.52,
+     "fim": 87.77
+    },
+    {
+     "texto": "Kitty",
+     "inicio": 87.52,
+     "fim": 87.77
+    },
+    {
+     "texto": "contou",
+     "inicio": 88.18,
+     "fim": 88.42
+    },
+    {
+     "texto": "das",
+     "inicio": 88.42,
+     "fim": 88.74
+    },
+    {
+     "texto": "espadas-de-são-jorge",
+     "inicio": 89.17,
+     "fim": 89.42
+    },
+    {
+     "texto": "na",
+     "inicio": 89.92,
+     "fim": 90.12
+    },
+    {
+     "texto": "porta",
+     "inicio": 90.12,
+     "fim": 90.32
+    },
+    {
+     "texto": "de",
+     "inicio": 90.32,
+     "fim": 90.56
+    },
+    {
+     "texto": "casa.",
+     "inicio": 90.56,
+     "fim": 90.96
+    }
+   ]
+  },
+  {
+   "indice": 29,
+   "texto": "E uma pessoa, que nem deixou o nome, deu a ideia de a biblioteca virar livros.",
+   "inicio": 91.16,
+   "fim": 95.66,
+   "palavras": [
+    {
+     "texto": "E",
+     "inicio": 91.16,
+     "fim": 91.26
+    },
+    {
+     "texto": "uma",
+     "inicio": 91.26,
+     "fim": 91.36
+    },
+    {
+     "texto": "pessoa,",
+     "inicio": 91.36,
+     "fim": 91.78
+    },
+    {
+     "texto": "que",
+     "inicio": 91.78,
+     "fim": 92.2
+    },
+    {
+     "texto": "nem",
+     "inicio": 92.2,
+     "fim": 92.36
+    },
+    {
+     "texto": "deixou",
+     "inicio": 92.36,
+     "fim": 92.66
+    },
+    {
+     "texto": "o",
+     "inicio": 92.66,
+     "fim": 92.8
+    },
+    {
+     "texto": "nome,",
+     "inicio": 92.8,
+     "fim": 93.16
+    },
+    {
+     "texto": "deu",
+     "inicio": 93.44,
+     "fim": 93.56
+    },
+    {
+     "texto": "a",
+     "inicio": 93.56,
+     "fim": 93.66
+    },
+    {
+     "texto": "ideia",
+     "inicio": 93.66,
+     "fim": 93.92
+    },
+    {
+     "texto": "de",
+     "inicio": 93.92,
+     "fim": 94.18
+    },
+    {
+     "texto": "a",
+     "inicio": 94.36,
+     "fim": 94.61
+    },
+    {
+     "texto": "biblioteca",
+     "inicio": 94.36,
+     "fim": 94.61
+    },
+    {
+     "texto": "virar",
+     "inicio": 94.8,
+     "fim": 95.2
+    },
+    {
+     "texto": "livros.",
+     "inicio": 95.2,
+     "fim": 95.66
+    }
+   ]
+  },
+  {
+   "indice": 30,
+   "texto": "Virou.",
+   "inicio": 95.98,
+   "fim": 96.23,
+   "palavras": [
+    {
+     "texto": "Virou.",
+     "inicio": 95.98,
+     "fim": 96.23
+    }
+   ]
+  },
+  {
+   "indice": 31,
+   "texto": "Quem quiser ajudar a manter o Urzal no ar, agora tem a página de apoio.",
+   "inicio": 96.76,
+   "fim": 100.44,
+   "palavras": [
+    {
+     "texto": "Quem",
+     "inicio": 96.76,
+     "fim": 96.92
+    },
+    {
+     "texto": "quiser",
+     "inicio": 96.92,
+     "fim": 97.18
+    },
+    {
+     "texto": "ajudar",
+     "inicio": 97.18,
+     "fim": 97.52
+    },
+    {
+     "texto": "a",
+     "inicio": 97.52,
+     "fim": 97.78
+    },
+    {
+     "texto": "manter",
+     "inicio": 97.78,
+     "fim": 97.92
+    },
+    {
+     "texto": "o",
+     "inicio": 97.92,
+     "fim": 98.14
+    },
+    {
+     "texto": "Urzal",
+     "inicio": 98.16,
+     "fim": 98.41
+    },
+    {
+     "texto": "no",
+     "inicio": 98.4,
+     "fim": 98.64
+    },
+    {
+     "texto": "ar,",
+     "inicio": 98.64,
+     "fim": 98.98
+    },
+    {
+     "texto": "agora",
+     "inicio": 99.18,
+     "fim": 99.34
+    },
+    {
+     "texto": "tem",
+     "inicio": 99.34,
+     "fim": 99.52
+    },
+    {
+     "texto": "a",
+     "inicio": 99.52,
+     "fim": 99.68
+    },
+    {
+     "texto": "página",
+     "inicio": 99.68,
+     "fim": 99.84
+    },
+    {
+     "texto": "de",
+     "inicio": 99.84,
+     "fim": 100.06
+    },
+    {
+     "texto": "apoio.",
+     "inicio": 100.06,
+     "fim": 100.44
+    }
+   ]
+  },
+  {
+   "indice": 32,
+   "texto": "Sem anúncio, sem vender dado de ninguém. Como ele sempre foi.",
+   "inicio": 100.78,
+   "fim": 104.08,
+   "palavras": [
+    {
+     "texto": "Sem",
+     "inicio": 100.78,
+     "fim": 100.92
+    },
+    {
+     "texto": "anúncio,",
+     "inicio": 100.92,
+     "fim": 101.52
+    },
+    {
+     "texto": "sem",
+     "inicio": 101.68,
+     "fim": 101.82
+    },
+    {
+     "texto": "vender",
+     "inicio": 101.99,
+     "fim": 102.24
+    },
+    {
+     "texto": "dado",
+     "inicio": 101.99,
+     "fim": 102.24
+    },
+    {
+     "texto": "de",
+     "inicio": 102.3,
+     "fim": 102.52
+    },
+    {
+     "texto": "ninguém.",
+     "inicio": 102.52,
+     "fim": 102.82
+    },
+    {
+     "texto": "Como",
+     "inicio": 103.22,
+     "fim": 103.4
+    },
+    {
+     "texto": "ele",
+     "inicio": 103.4,
+     "fim": 103.56
+    },
+    {
+     "texto": "sempre",
+     "inicio": 103.56,
+     "fim": 103.82
+    },
+    {
+     "texto": "foi.",
+     "inicio": 103.82,
+     "fim": 104.08
+    }
+   ]
+  },
+  {
+   "indice": 33,
+   "texto": "Agora são sessenta lições, setenta e oito cartas de tarô, cinquenta cristais, cinquenta e seis ervas e trinta e sete feitiços.",
+   "inicio": 104.56,
+   "fim": 112.62,
+   "palavras": [
+    {
+     "texto": "Agora",
+     "inicio": 104.56,
+     "fim": 104.8
+    },
+    {
+     "texto": "são",
+     "inicio": 104.8,
+     "fim": 105.12
+    },
+    {
+     "texto": "sessenta",
+     "inicio": 105.16,
+     "fim": 105.41
+    },
+    {
+     "texto": "lições,",
+     "inicio": 105.52,
+     "fim": 106.18
+    },
+    {
+     "texto": "setenta",
+     "inicio": 106.3,
+     "fim": 106.55
+    },
+    {
+     "texto": "e",
+     "inicio": 106.3,
+     "fim": 106.55
+    },
+    {
+     "texto": "oito",
+     "inicio": 106.3,
+     "fim": 106.55
+    },
+    {
+     "texto": "cartas",
+     "inicio": 107.08,
+     "fim": 107.66
+    },
+    {
+     "texto": "de",
+     "inicio": 107.66,
+     "fim": 107.82
+    },
+    {
+     "texto": "tarô,",
+     "inicio": 107.82,
+     "fim": 108.18
+    },
+    {
+     "texto": "cinquenta",
+     "inicio": 108.36,
+     "fim": 108.61
+    },
+    {
+     "texto": "cristais,",
+     "inicio": 108.9,
+     "fim": 109.66
+    },
+    {
+     "texto": "cinquenta",
+     "inicio": 109.66,
+     "fim": 109.91
+    },
+    {
+     "texto": "e",
+     "inicio": 109.66,
+     "fim": 109.91
+    },
+    {
+     "texto": "seis",
+     "inicio": 109.66,
+     "fim": 109.91
+    },
+    {
+     "texto": "ervas",
+     "inicio": 110.42,
+     "fim": 111.02
+    },
+    {
+     "texto": "e",
+     "inicio": 111.02,
+     "fim": 111.34
+    },
+    {
+     "texto": "trinta",
+     "inicio": 111.41,
+     "fim": 111.66
+    },
+    {
+     "texto": "e",
+     "inicio": 111.41,
+     "fim": 111.66
+    },
+    {
+     "texto": "sete",
+     "inicio": 111.41,
+     "fim": 111.66
+    },
+    {
+     "texto": "feitiços.",
+     "inicio": 111.8,
+     "fim": 112.62
+    }
+   ]
+  },
+  {
+   "indice": 34,
+   "texto": "Tudo aberto. Tudo de graça. Como sempre vai ser.",
+   "inicio": 112.86,
+   "fim": 115.64,
+   "palavras": [
+    {
+     "texto": "Tudo",
+     "inicio": 112.86,
+     "fim": 113.0
+    },
+    {
+     "texto": "aberto.",
+     "inicio": 113.0,
+     "fim": 113.48
+    },
+    {
+     "texto": "Tudo",
+     "inicio": 113.62,
+     "fim": 113.84
+    },
+    {
+     "texto": "de",
+     "inicio": 113.84,
+     "fim": 114.04
+    },
+    {
+     "texto": "graça.",
+     "inicio": 114.04,
+     "fim": 114.46
+    },
+    {
+     "texto": "Como",
+     "inicio": 114.6,
+     "fim": 114.84
+    },
+    {
+     "texto": "sempre",
+     "inicio": 114.84,
+     "fim": 115.1
+    },
+    {
+     "texto": "vai",
+     "inicio": 115.1,
+     "fim": 115.36
+    },
+    {
+     "texto": "ser.",
+     "inicio": 115.36,
+     "fim": 115.64
+    }
+   ]
+  },
+  {
+   "indice": 35,
+   "texto": "Esse vídeo é pra agradecer.",
+   "inicio": 116.02,
+   "fim": 117.28,
+   "palavras": [
+    {
+     "texto": "Esse",
+     "inicio": 116.02,
+     "fim": 116.18
+    },
+    {
+     "texto": "vídeo",
+     "inicio": 116.18,
+     "fim": 116.36
+    },
+    {
+     "texto": "é",
+     "inicio": 116.36,
+     "fim": 116.56
+    },
+    {
+     "texto": "pra",
+     "inicio": 116.48,
+     "fim": 116.73
+    },
+    {
+     "texto": "agradecer.",
+     "inicio": 116.6,
+     "fim": 117.28
+    }
+   ]
+  },
+  {
+   "indice": 36,
+   "texto": "Obrigada a quem comentou, salvou e mostrou o Urzal pra alguém.",
+   "inicio": 117.88,
+   "fim": 121.32,
+   "palavras": [
+    {
+     "texto": "Obrigada",
+     "inicio": 117.88,
+     "fim": 118.24
+    },
+    {
+     "texto": "a",
+     "inicio": 118.14,
+     "fim": 118.39
+    },
+    {
+     "texto": "quem",
+     "inicio": 118.4,
+     "fim": 118.52
+    },
+    {
+     "texto": "comentou,",
+     "inicio": 118.52,
+     "fim": 119.12
+    },
+    {
+     "texto": "salvou",
+     "inicio": 119.32,
+     "fim": 119.84
+    },
+    {
+     "texto": "e",
+     "inicio": 119.84,
+     "fim": 120.04
+    },
+    {
+     "texto": "mostrou",
+     "inicio": 120.04,
+     "fim": 120.42
+    },
+    {
+     "texto": "o",
+     "inicio": 120.42,
+     "fim": 120.58
+    },
+    {
+     "texto": "Urzal",
+     "inicio": 120.66,
+     "fim": 120.91
+    },
+    {
+     "texto": "pra",
+     "inicio": 120.9,
+     "fim": 121.04
+    },
+    {
+     "texto": "alguém.",
+     "inicio": 121.04,
+     "fim": 121.32
+    }
+   ]
+  },
+  {
+   "indice": 37,
+   "texto": "Obrigada a quem vota, acende uma vela e planta uma flor no campo.",
+   "inicio": 121.76,
+   "fim": 125.26,
+   "palavras": [
+    {
+     "texto": "Obrigada",
+     "inicio": 121.76,
+     "fim": 122.02
+    },
+    {
+     "texto": "a",
+     "inicio": 121.98,
+     "fim": 122.23
+    },
+    {
+     "texto": "quem",
+     "inicio": 122.2,
+     "fim": 122.32
+    },
+    {
+     "texto": "vota,",
+     "inicio": 122.68,
+     "fim": 122.93
+    },
+    {
+     "texto": "acende",
+     "inicio": 123.16,
+     "fim": 123.28
+    },
+    {
+     "texto": "uma",
+     "inicio": 123.28,
+     "fim": 123.52
+    },
+    {
+     "texto": "vela",
+     "inicio": 123.52,
+     "fim": 123.9
+    },
+    {
+     "texto": "e",
+     "inicio": 123.9,
+     "fim": 124.06
+    },
+    {
+     "texto": "planta",
+     "inicio": 124.06,
+     "fim": 124.32
+    },
+    {
+     "texto": "uma",
+     "inicio": 124.32,
+     "fim": 124.46
+    },
+    {
+     "texto": "flor",
+     "inicio": 124.46,
+     "fim": 124.68
+    },
+    {
+     "texto": "no",
+     "inicio": 124.68,
+     "fim": 124.94
+    },
+    {
+     "texto": "campo.",
+     "inicio": 124.94,
+     "fim": 125.26
+    }
+   ]
+  },
+  {
+   "indice": 38,
+   "texto": "Obrigada a quem aponta um erro. É assim que ele melhora.",
+   "inicio": 125.8,
+   "fim": 128.24,
+   "palavras": [
+    {
+     "texto": "Obrigada",
+     "inicio": 125.8,
+     "fim": 126.04
+    },
+    {
+     "texto": "a",
+     "inicio": 126.32,
+     "fim": 126.44
+    },
+    {
+     "texto": "quem",
+     "inicio": 126.45,
+     "fim": 126.7
+    },
+    {
+     "texto": "aponta",
+     "inicio": 126.45,
+     "fim": 126.7
+    },
+    {
+     "texto": "um",
+     "inicio": 126.58,
+     "fim": 126.82
+    },
+    {
+     "texto": "erro.",
+     "inicio": 126.82,
+     "fim": 127.04
+    },
+    {
+     "texto": "É",
+     "inicio": 127.22,
+     "fim": 127.46
+    },
+    {
+     "texto": "assim",
+     "inicio": 127.46,
+     "fim": 127.64
+    },
+    {
+     "texto": "que",
+     "inicio": 127.64,
+     "fim": 127.76
+    },
+    {
+     "texto": "ele",
+     "inicio": 127.76,
+     "fim": 127.84
+    },
+    {
+     "texto": "melhora.",
+     "inicio": 127.84,
+     "fim": 128.24
+    }
+   ]
+  },
+  {
+   "indice": 39,
+   "texto": "E obrigada a ela.",
+   "inicio": 128.94,
+   "fim": 130.12,
+   "palavras": [
+    {
+     "texto": "E",
+     "inicio": 128.94,
+     "fim": 129.18
+    },
+    {
+     "texto": "obrigada",
+     "inicio": 129.18,
+     "fim": 129.54
+    },
+    {
+     "texto": "a",
+     "inicio": 129.54,
+     "fim": 129.8
+    },
+    {
+     "texto": "ela.",
+     "inicio": 129.8,
+     "fim": 130.12
+    }
+   ]
+  },
+  {
+   "indice": 40,
+   "texto": "A minha garota, que queria aprender bruxaria.",
+   "inicio": 130.28,
+   "fim": 132.58,
+   "palavras": [
+    {
+     "texto": "A",
+     "inicio": 130.28,
+     "fim": 130.46
+    },
+    {
+     "texto": "minha",
+     "inicio": 130.46,
+     "fim": 130.66
+    },
+    {
+     "texto": "garota,",
+     "inicio": 130.66,
+     "fim": 131.12
+    },
+    {
+     "texto": "que",
+     "inicio": 131.26,
+     "fim": 131.38
+    },
+    {
+     "texto": "queria",
+     "inicio": 131.38,
+     "fim": 131.62
+    },
+    {
+     "texto": "aprender",
+     "inicio": 131.62,
+     "fim": 131.88
+    },
+    {
+     "texto": "bruxaria.",
+     "inicio": 132.33,
+     "fim": 132.58
+    }
+   ]
+  },
+  {
+   "indice": 41,
+   "texto": "O Urzal nasceu pra ela, e o nome científico da urze é Erica.",
+   "inicio": 133.04,
+   "fim": 136.94,
+   "palavras": [
+    {
+     "texto": "O",
+     "inicio": 133.04,
+     "fim": 133.12
+    },
+    {
+     "texto": "Urzal",
+     "inicio": 133.18,
+     "fim": 133.43
+    },
+    {
+     "texto": "nasceu",
+     "inicio": 133.32,
+     "fim": 133.76
+    },
+    {
+     "texto": "pra",
+     "inicio": 133.76,
+     "fim": 134.1
+    },
+    {
+     "texto": "ela,",
+     "inicio": 134.1,
+     "fim": 134.48
+    },
+    {
+     "texto": "e",
+     "inicio": 134.76,
+     "fim": 134.94
+    },
+    {
+     "texto": "o",
+     "inicio": 134.94,
+     "fim": 135.0
+    },
+    {
+     "texto": "nome",
+     "inicio": 135.0,
+     "fim": 135.18
+    },
+    {
+     "texto": "científico",
+     "inicio": 135.18,
+     "fim": 135.58
+    },
+    {
+     "texto": "da",
+     "inicio": 135.58,
+     "fim": 135.88
+    },
+    {
+     "texto": "urze",
+     "inicio": 135.9,
+     "fim": 136.15
+    },
+    {
+     "texto": "é",
+     "inicio": 136.22,
+     "fim": 136.64
+    },
+    {
+     "texto": "Erica.",
+     "inicio": 136.64,
+     "fim": 136.94
+    }
+   ]
+  },
+  {
+   "indice": 42,
+   "texto": "Eu plantei um campo com o nome dela.",
+   "inicio": 136.94,
+   "fim": 139.12,
+   "palavras": [
+    {
+     "texto": "Eu",
+     "inicio": 136.94,
+     "fim": 137.52
+    },
+    {
+     "texto": "plantei",
+     "inicio": 137.52,
+     "fim": 137.8
+    },
+    {
+     "texto": "um",
+     "inicio": 137.8,
+     "fim": 138.0
+    },
+    {
+     "texto": "campo",
+     "inicio": 138.0,
+     "fim": 138.24
+    },
+    {
+     "texto": "com",
+     "inicio": 138.24,
+     "fim": 138.5
+    },
+    {
+     "texto": "o",
+     "inicio": 138.5,
+     "fim": 138.56
+    },
+    {
+     "texto": "nome",
+     "inicio": 138.56,
+     "fim": 138.76
+    },
+    {
+     "texto": "dela.",
+     "inicio": 138.76,
+     "fim": 139.12
+    }
+   ]
+  },
+  {
+   "indice": 43,
+   "texto": "Agora tem um monte de gente plantando comigo.",
+   "inicio": 139.4,
+   "fim": 141.38,
+   "palavras": [
+    {
+     "texto": "Agora",
+     "inicio": 139.4,
+     "fim": 139.56
+    },
+    {
+     "texto": "tem",
+     "inicio": 139.56,
+     "fim": 139.76
+    },
+    {
+     "texto": "um",
+     "inicio": 139.76,
+     "fim": 139.96
+    },
+    {
+     "texto": "monte",
+     "inicio": 139.96,
+     "fim": 140.22
+    },
+    {
+     "texto": "de",
+     "inicio": 140.22,
+     "fim": 140.4
+    },
+    {
+     "texto": "gente",
+     "inicio": 140.4,
+     "fim": 140.6
+    },
+    {
+     "texto": "plantando",
+     "inicio": 140.6,
+     "fim": 141.02
+    },
+    {
+     "texto": "comigo.",
+     "inicio": 141.02,
+     "fim": 141.38
+    }
+   ]
+  },
+  {
+   "indice": 44,
+   "texto": "Se você chegou agora, seja bem-vinda.",
+   "inicio": 141.84,
+   "fim": 143.79,
+   "palavras": [
+    {
+     "texto": "Se",
+     "inicio": 141.84,
+     "fim": 141.94
+    },
+    {
+     "texto": "você",
+     "inicio": 141.94,
+     "fim": 142.14
+    },
+    {
+     "texto": "chegou",
+     "inicio": 142.14,
+     "fim": 142.34
+    },
+    {
+     "texto": "agora,",
+     "inicio": 142.34,
+     "fim": 142.8
+    },
+    {
+     "texto": "seja",
+     "inicio": 143.0,
+     "fim": 143.2
+    },
+    {
+     "texto": "bem-vinda.",
+     "inicio": 143.54,
+     "fim": 143.79
+    }
+   ]
+  },
+  {
+   "indice": 45,
+   "texto": "Pega a sua flor. O campo é seu também.",
+   "inicio": 144.08,
+   "fim": 146.32,
+   "palavras": [
+    {
+     "texto": "Pega",
+     "inicio": 144.08,
+     "fim": 144.34
+    },
+    {
+     "texto": "a",
+     "inicio": 144.34,
+     "fim": 144.42
+    },
+    {
+     "texto": "sua",
+     "inicio": 144.42,
+     "fim": 144.52
+    },
+    {
+     "texto": "flor.",
+     "inicio": 144.52,
+     "fim": 144.8
+    },
+    {
+     "texto": "O",
+     "inicio": 145.18,
+     "fim": 145.28
+    },
+    {
+     "texto": "campo",
+     "inicio": 145.28,
+     "fim": 145.48
+    },
+    {
+     "texto": "é",
+     "inicio": 145.48,
+     "fim": 145.76
+    },
+    {
+     "texto": "seu",
+     "inicio": 145.7,
+     "fim": 145.95
+    },
+    {
+     "texto": "também.",
+     "inicio": 145.92,
+     "fim": 146.32
+    }
+   ]
+  },
+  {
+   "indice": 46,
+   "texto": "Urzal. Floresce onde quase nada cresce.",
+   "inicio": 147.21,
+   "fim": 149.78,
+   "palavras": [
+    {
+     "texto": "Urzal.",
+     "inicio": 147.21,
+     "fim": 147.46
+    },
+    {
+     "texto": "Floresce",
+     "inicio": 147.21,
+     "fim": 147.46
+    },
+    {
+     "texto": "onde",
+     "inicio": 147.21,
+     "fim": 147.46
+    },
+    {
+     "texto": "quase",
+     "inicio": 148.5,
+     "fim": 148.84
+    },
+    {
+     "texto": "nada",
+     "inicio": 148.84,
+     "fim": 149.24
+    },
+    {
+     "texto": "cresce.",
+     "inicio": 149.24,
+     "fim": 149.78
+    }
+   ]
+  }
+ ]
+}
