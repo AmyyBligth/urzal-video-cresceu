@@ -1,0 +1,46 @@
+name: Renderizar vídeo Urzal
+
+on:
+  push:
+    branches:
+      - render/github-actions
+    paths:
+      - ".github/workflows/render-video.yml"
+      - "src/**"
+      - "assets/**"
+      - "package.json"
+      - "remotion.config.ts"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    name: Render MP4
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Instalar dependências
+        run: npm install --no-audit --no-fund
+
+      - name: Renderizar vídeo
+        run: |
+          mkdir -p saida
+          npx remotion render src/index.ts UrzalCresceu saida/urzal-cresceu-v4.mp4 --concurrency=1
+
+      - name: Disponibilizar MP4
+        uses: actions/upload-artifact@v4
+        with:
+          name: urzal-cresceu-v4
+          path: saida/urzal-cresceu-v4.mp4
+          if-no-files-found: error
+          retention-days: 7
