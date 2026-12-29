@@ -1,6 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { brand, msToFrame } from "../brand";
+import { PHRASES } from "../data/scriptData";
 
 type Particle = {
   x: number;
@@ -67,18 +68,17 @@ export const Stage: React.FC = () => {
   const t = frame / 30;
 
   // Emotional arc aura:
-  // Act I (0-26.6s): warm dreamy purple/rose
-  // Act II (26.6-124.6s): bright vibrant magenta-violet showcase
-  // Act III (124.6-162.8s): warm heartfelt gold-rose glow
-  // Finale (162.8-168.3s): clean end card hides stage particles smoothly
-  const endFade = interpolate(frame, [msToFrame(162400), msToFrame(163000)], [1, 0], {
+  // Act I: warm dreamy purple/rose; Act II: bright magenta-violet; Act III: warm gold-rose.
+  // All transitions derive from the v4 phrase map, not hard-coded v3 timestamps.
+  const finalStartMs = PHRASES[45].startMs;
+  const endFade = interpolate(frame, [msToFrame(finalStartMs - 400), msToFrame(finalStartMs + 200)], [1, 0], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
 
   const warmBlend = interpolate(
     frame,
-    [msToFrame(124000), msToFrame(131000), msToFrame(162000)],
+    [msToFrame(PHRASES[32].startMs), msToFrame(PHRASES[34].startMs), msToFrame(finalStartMs)],
     [0, 1, 1],
     { extrapolateLeft: "clamp", extrapolateRight: "clamp" },
   );

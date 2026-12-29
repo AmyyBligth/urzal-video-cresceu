@@ -1,6 +1,7 @@
 import React from "react";
 import {
   AbsoluteFill,
+  Audio,
   Easing,
   Img,
   interpolate,
@@ -94,13 +95,15 @@ const StickerScene: React.FC<{
 export const UrzalCresceu: React.FC = () => {
   loadFonts();
   const frame = useCurrentFrame();
-  const finalFrom = F(45);
+  const finalFrom = F(46);
   const finalIn = ramp(frame, finalFrom, finalFrom + 14);
   const finalScale = interpolate(frame, [finalFrom, finalFrom + 40], [1.045, 1], clamp);
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#190726" }}>
       <Stage />
+      <Audio src={staticFile("narracao-urzal-cresceu-v4.mp3")} />
+      <Audio src={staticFile("study-and-relax-freepd.mp3")} volume={0.12} />
 
       {/* Ato I — abertura */}
       <CardScene from={F(1)} to={FEND(2)} src="cartoes/duo.png" width={690} centerY={1000} tiltDeg={-1.2} />
@@ -131,24 +134,24 @@ export const UrzalCresceu: React.FC = () => {
       <PhoneScene from={F(25)} to={FEND(26)} screen="07-mural.png" panFrom={0} panTo={-150} />
       <CardScene from={F(27)} to={FEND(27)} src="cartoes/defumacao.png" width={910} tiltDeg={1.2} />
       <CardScene from={F(28)} to={FEND(28)} src="cartoes/espada.png" width={600} centerY={1000} />
-      <CardScene from={F(29)} to={FEND(29)} src="cartoes/livro.png" width={600} centerY={1010} tiltDeg={-1.2} />
+      <CardScene from={F(29)} to={FEND(30)} src="cartoes/livro.png" width={600} centerY={1010} tiltDeg={-1.2} />
 
       {/* Apoio e números */}
-      <PhoneScene from={F(30)} to={FEND(31)} screen="08-apoiar.png" panFrom={0} panTo={-120} />
-      <StickerScene from={F(32)} to={FEND(32)} src="adesivos/giesta-comemora.png" width={500} />
-      <CardScene from={F(33)} to={FEND(33)} src="cartoes/ceu.png" width={910} tiltDeg={1.2} />
-      <StickerScene from={F(34)} to={FEND(34)} src="adesivos/giesta-coracao.png" width={520} />
+      <PhoneScene from={F(31)} to={FEND(32)} screen="08-apoiar.png" panFrom={0} panTo={-120} />
+      <StickerScene from={F(33)} to={FEND(33)} src="adesivos/giesta-comemora.png" width={500} />
+      <CardScene from={F(34)} to={FEND(34)} src="cartoes/ceu.png" width={910} tiltDeg={1.2} />
+      <StickerScene from={F(35)} to={FEND(35)} src="adesivos/giesta-coracao.png" width={520} />
 
       {/* Agradecimentos */}
-      <CardScene from={F(35)} to={FEND(35)} src="cartoes/ler-outra.png" width={910} tiltDeg={-1.2} />
-      <CardScene from={F(36)} to={FEND(36)} src="cartoes/velas.png" width={910} tiltDeg={1.2} />
-      <CardScene from={F(37)} to={FEND(37)} src="cartoes/etica.png" width={910} tiltDeg={-1.2} />
-      <CardScene from={F(38)} to={FEND(39)} src="cartoes/erica-solo.png" width={560} centerY={990} />
-      <CardScene from={F(40)} to={FEND(40)} src="cartoes/urze.png" width={600} centerY={1000} />
-      <CardScene from={F(41)} to={FEND(41)} src="cartoes/cantinho.png" width={930} centerY={990} />
-      <CardScene from={F(42)} to={FEND(42)} src="cartoes/planta.png" width={910} tiltDeg={1.2} />
-      <CardScene from={F(43)} to={FEND(43)} src="cartoes/flor.png" width={600} centerY={1000} />
-      <CardScene from={F(44)} to={FEND(44)} src="cartoes/buque.png" width={600} centerY={1010} tiltDeg={-1.2} />
+      <CardScene from={F(36)} to={FEND(36)} src="cartoes/ler-outra.png" width={910} tiltDeg={-1.2} />
+      <CardScene from={F(37)} to={FEND(37)} src="cartoes/velas.png" width={910} tiltDeg={1.2} />
+      <CardScene from={F(38)} to={FEND(38)} src="cartoes/etica.png" width={910} tiltDeg={-1.2} />
+      <CardScene from={F(39)} to={FEND(40)} src="cartoes/erica-solo.png" width={560} centerY={990} />
+      <CardScene from={F(41)} to={FEND(41)} src="cartoes/urze.png" width={600} centerY={1000} />
+      <CardScene from={F(42)} to={FEND(42)} src="cartoes/cantinho.png" width={930} centerY={990} />
+      <CardScene from={F(43)} to={FEND(43)} src="cartoes/planta.png" width={910} tiltDeg={1.2} />
+      <CardScene from={F(44)} to={FEND(44)} src="cartoes/flor.png" width={600} centerY={1000} />
+      <CardScene from={F(45)} to={FEND(45)} src="cartoes/buque.png" width={600} centerY={1010} tiltDeg={-1.2} />
 
       {/* Cartão final */}
       {frame >= finalFrom - 2 && (
